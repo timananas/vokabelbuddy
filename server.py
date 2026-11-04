@@ -656,9 +656,13 @@ def _pool(book, chapters, from_n=None, to_n=None):
             cfk = en.casefold()
             en_count[cfk] = en_count.get(cfk, 0) + 1
             qid = f'{book}|{chnum}|{cfk}' + (f'#{en_count[cfk]}' if en_count[cfk] > 1 else '')
-            gpos += 1
             if not in_sel:
                 continue
+            # gpos zählt NUR die gewählten Kapitel (fortlaufend über die Auswahl).
+            # Vorher lief der Zähler buchweit weiter → die Dropdown-Nummern (#1..#N)
+            # passten nicht zum from/to-Filter und ein Bereich lieferte null Vokabeln
+            # ("nur ein Strich" im Schreibtest, 04.11.26).
+            gpos += 1
             if from_n and gpos < from_n:
                 continue
             if to_n and gpos > to_n:

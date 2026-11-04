@@ -1164,6 +1164,16 @@ function fnWantCount(){
   const fv=parseInt($('fromSel').value,10)||0, tv=parseInt($('toSel').value,10)||0;
   return (fv>0||tv>0)?((tv||999999)-(fv||1)+1):'all';
 }
+// Ein Bereich aus einer FRÜHEREN Kapitel-Auswahl kann außerhalb der jetzigen liegen —
+// dann liefert der Server 0 Vokabeln und der Test zeigt nur „—“ (Tims Meldung 04.11.26).
+// Lösung: einmal ohne Bereich neu starten.
+function rangeIsSet(){ return !!($('fromSel') && ($('fromSel').value || $('toSel').value)); }
+function clearRangeOnly(){
+  if(!$('fromSel')) return;
+  $('fromSel').value=''; $('toSel').value='';
+  if(window.paintDD){ paintDD('ddFrom','fromSel','Von'); paintDD('ddTo','toSel','Bis'); }
+  applyRange();
+}
 async function startQuiz(){
   if(!kid||!sel.size) return;
   mode='quiz'; show('viewQuiz','viewHome');
@@ -1234,8 +1244,11 @@ async function startQuiz(){
   try{ quiz=await (await fetch(u)).json(); }
   catch(e){ $('qbox').innerHTML='<p class="sub">Server nicht erreichbar.</p>'; return; }
   if(quiz.error||!(quiz.questions||[]).length){
-    $('qbox').innerHTML=`<p class="sub">${esc(quiz.error||'Keine Vokabeln gefunden.')}</p>`; return;
+    if(rangeIsSet() && !window._qRetried){ window._qRetried=true; clearRangeOnly(); return startQuiz(); }
+    window._qRetried=false;
+    $('qbox').innerHTML=`<p class="sub">${esc(quiz.error||'Keine Vokabeln gefunden.')} – Bereich zurücksetzen und erneut starten.</p>`; return;
   }
+  window._qRetried=false;
   window._nonce=nonce;
   window._quizAdvance=quizAdvance;
   renderQ();
@@ -1487,7 +1500,14 @@ async function startWrite(){
     `&chapters=${[...sel].map(s=>encodeURIComponent(s)).join(',')}&count=${wantCount}&nonce=${encodeURIComponent(nonce)}${qs}`;
   try{
     const r=await (await fetch(u)).json();
-    if(r.error||!(r.items||[]).length){ $('wPrompt').textContent='—'; $('wMeta').textContent=r.error||'Keine Vokabeln.'; return; }
+    if(r.error||!(r.items||[]).length){
+      if(rangeIsSet() && !window._wRetried){ window._wRetried=true; clearRangeOnly(); return startWrite(); }
+      window._wRetried=false;
+      $('wPrompt').textContent='Keine Vokabeln';
+      $('wMeta').textContent=(r.error||'Keine Vokabeln im gewählten Bereich')+' – bitte Kapitel oder Bereich prüfen.';
+      return;
+    }
+    window._wRetried=false;
     window._wItems=r.items;
   }catch(e){ $('wMeta').textContent='Server nicht erreichbar.'; return; }
   renderWrite();
@@ -1588,12 +1608,15 @@ async function startCards(){
   try{
     const r=await (await fetch(u)).json();
     if(r.error||!(r.cards||[]).length){
+      if(rangeIsSet() && !window._cRetried){ window._cRetried=true; clearRangeOnly(); return startCards(); }
+      window._cRetried=false;
       // NIEMALS leer: Fehler sichtbar zeigen (inkl. abgelaufener Session — 401-Case
       // zeigt der 401-Interceptor → redirect auf /login):
-      $('cardFront').textContent='—';
-      $('cardMeta').textContent=r.error||'Keine Karten in diesem Bereich.';
+      $('cardFront').textContent='Keine Karten';
+      $('cardMeta').textContent=(r.error||'Keine Karten in diesem Bereich')+' – bitte Kapitel oder Bereich prüfen.';
       return;
     }
+    window._cRetried=false;
     window._cards=r.cards;
   }catch(e){ $('cardMeta').textContent='Server nicht erreichbar.'; return; }
   window._lastWrong=[]; window._lastWrongCards=[];

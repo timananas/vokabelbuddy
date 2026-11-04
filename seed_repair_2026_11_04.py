@@ -31,13 +31,22 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SEED_DIR = os.path.join(ROOT, 'seed')
 
 # Vergangenheitsformen, die als angeklebte Reste erkannt werden.
-PAST = set("""laid shook stood woke hung stuck spoke sang ran made took went did had
-thought brought bought caught taught felt kept left meant met paid said sold told
-understood won wore worn drove driven ate eaten fell fallen flew flown forgot
-forgotten gave given knew known saw seen slept swam swum threw thrown wrote written
-read got lost sent spent built dealt found heard held hit hurt led lent let lit
-rode ridden rang rung rose risen sought shone shot showed shown shut sunk sat split
-spread stole stolen struck swore sworn swept swung tore torn upset wound""".split())
+PAST = set("""
+arose arisen awoke awoken was were been bore borne born beat beaten became become
+began begun bent bet bit bitten bled blew blown broke broken bred brought built
+burnt burst bought caught chose chosen came come cost crept cut dealt dug did done
+drew drawn dreamt drank drunk drove driven dwelt ate eaten fell fallen fed felt
+fought found fled flew flown forbade forbidden forgot forgotten forgave forgiven
+froze frozen got gotten gave given went gone grew grown hung had heard hid hidden
+hit held hurt kept knelt knew known laid led leant leapt learnt left lent let lay
+lain lit lost made meant met mistook mistaken paid put quit read rode ridden rang
+rung rose risen ran run said saw seen sought sold sent set sewed sewn shook shaken
+shone shot showed shown shrank shrunk shut sang sung sank sunk sat slept slid smelt
+sowed sown spoke spoken sped spelt spent spilt spun spat split spoilt spread sprang
+sprung stole stolen stuck stung stank stunk struck strung swore sworn swept swam
+swum swung took taken taught tore torn told thought threw thrown understood
+undertook undertaken upset woke woken wore worn wove woven wept won wound wrote
+written""".split())
 
 # Eintraege, bei denen die Automatik NICHT greifen darf (echte Wendungen).
 SKIP = {'be'}  # '(to) be left' = uebrig sein
