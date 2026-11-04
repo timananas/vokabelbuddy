@@ -941,75 +941,96 @@ def _levenshtein(a, b):
     return prev[-1]
 
 
-def _alternatives(answer):
-    """Übersetzung in acceptable Varianten splitten ('a, b / c; d').
-    KLAMMER-ERGÄNZUNGEN werden abgespalten: 'vor der Schule (vor Schulbeginn)' → 'vor der Schule'."""
-    parts = re.split(r'\s*[/;]\s*|\s*,\s*', str(answer or ''))
-    variants = []
-    for p in parts:
-        # Klammern (+Inhalt) raus — sie sind optional-Info
-        p = re.sub(r'\([^()]*\)', '', p)
-        p = _norm_text(p)
-        if p and p not in variants:
-            variants.append(p)
-    if not variants:
-        n = _norm_text(answer)
-        if n:
-            variants = [n]
-    return variants
+_PH_RE = re.compile(r'\s(?:sich|sth|sb|jn|jm|jd|jdn|jdm|jemand|jemanden|jemandem|etwas|man)(?:\.)?(?=\s)')
 
 
-DE_PLACEHOLDER = re.compile(r'^(?:sich|jn|jn\.|jm|jm\.|jemanden|jemandem|jemand|etwas|man|jdn|jd)\s+')
+def _strip_ph(s):
+    """Platzhalter ('sth.', 'sb.', 'jn.', 'sich', 'etwas') sind OPTIONAL — auf beiden Seiten strippen."""
+    prev = None
+    s = ' ' + str(s or '') + ' '
+    while prev != s:
+        prev = s
+        s = _PH_RE.sub('', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def _variants(answer):
+    """Alle zulässigen Schreibweisen eines Eintrags.
+
+    WICHTIG: Die KOMPLETTE Lösung ist immer eine Variante — auch wenn sie Kommas
+    enthält ('Pfannkuchen, Eierkuchen'). Vorher wurde die Lösung an ',' ';' '/'
+    zerlegt und nur die Einzelteile geprüft; wer die angezeigte Lösung abtippte,
+    bekam 'falsch' (Tims Meldung 04.11.26).
+    """
+    raw = str(answer or '')
+    out = []
+
+    def add(s):
+        s = _norm_text(s)
+        if s and s not in out:
+            out.append(s)
+
+    def expand(s):
+        # '(Ein-)Käufer' -> 'EinKäufer' (Präfix aus der Klammer ankleben), 'Tänzer/in' -> 'Tänzerin'
+        s = re.sub(r'\(([^()]*)-\)', lambda m: m.group(1), s)
+        return re.sub(r'(\w)/in\b', r'\1in', s)
+
+    add(raw)                                   # genau wie angezeigt (auch mit Klammern)
+    joined = expand(raw)
+    add(joined)                                # Präfix angeklebt, /in aufgelöst
+    plain = re.sub(r'\([^()]*\)', '', raw)      # Klammer-Inhalte weg
+    add(expand(plain))
+    for src in (joined, plain):                 # Einzelvarianten an , ; /
+        for part in re.split(r'\s*[/;]\s*|\s*,\s*', src):
+            part = re.sub(r'\([^()]*\)', '', part)
+            add(expand(part))
+    return out
+
+
+def _written_eval(answer, text):
+    """{'verdict': 'no'|'half'|'full', 'match': <getroffene Variante>}."""
+    t = _norm_text(text)
+    if not t:
+        return {'verdict': 'no', 'match': ''}
+    alts = _variants(answer)
+    # Eingabe auch ohne Klammer-Inhalte prüfen (Kind tippt '(infml) Kind' als 'Kind')
+    t_forms = [t]
+    t_np = _norm_text(re.sub(r'\([^()]*\)', '', str(text or '')))
+    if t_np and t_np != t:
+        t_forms.append(t_np)
+    t_ph_forms = [_strip_ph(x) for x in t_forms]
+    # 1) FULL: exakt, 1 Tippfehler, 2-Wort-Regel oder ohne Platzhalter gleich
+    for alt in alts:
+        a_ph = _strip_ph(alt)
+        for tt, ttp in zip(t_forms, t_ph_forms):
+            if tt == alt or (len(alt) >= 5 and _levenshtein(tt, alt) <= 1):
+                return {'verdict': 'full', 'match': alt}
+            aw, tw = alt.split(), tt.split()
+            if len(aw) == len(tw) == 2 and all(
+                    a == b or (min(len(a), len(b)) >= 5 and _levenshtein(a, b) <= 1)
+                    for a, b in zip(aw, tw)):
+                return {'verdict': 'full', 'match': alt}
+            if a_ph and (a_ph == ttp or (len(a_ph) >= 6 and _levenshtein(a_ph, ttp) <= 1)):
+                return {'verdict': 'full', 'match': alt}
+    # 2) HALF: nur ein Teil der mehrteiligen Lösung (Kernbedeutung) …
+    for alt in alts:
+        aw = alt.split()
+        for tt in t_forms:
+            tw = tt.split()
+            if tw and len(tw) < len(aw) and all(w in aw for w in tw) and len(tt) >= 3:
+                return {'verdict': 'half', 'match': alt}
+        # … oder 2 Tippfehler bei langen Wörtern
+        if len(alt) >= 8 and _levenshtein(t, alt) <= 2:
+            return {'verdict': 'half', 'match': alt}
+    return {'verdict': 'no', 'match': ''}
 
 
 def _written_cmp(answer, text):
-    """'no' | 'half' | 'full' — halb = Kernbedeutung stimmt (Platzhalter/Anteil ignoriert)."""
-    t = _norm_text(text)
-    if not t:
-        return 'no'
-    alts = _alternatives(answer)
-    # 1) FULL: exakt oder 1-Tippfehler
-    for alt in alts:
-        if t == alt:
-            return 'full'
-        if len(alt) >= 5 and _levenshtein(t, alt) <= 1:
-            return 'full'
-        aw, tw = alt.split(), t.split()
-        if len(aw) == len(tw) == 2 and all(
-                a == b or (min(len(a), len(b)) >= 5 and _levenshtein(a, b) <= 1)
-                for a, b in zip(aw, tw)):
-            return 'full'
-    # 2) HALF a): mehrteilige Lösung — eine Komponente exakt/lev1 passt
-    if alts:
-        for alt in alts:
-            pass
-        # Platzhalter strippen ('sich', 'jn.', 'jm.', 'etwas') — auf BEIDEN Seiten
-        def strip_ph(s):
-            prev = None
-            s = ' ' + s + ' '
-            while prev != s:
-                prev = s
-                s = re.sub(r'\s(?:sich|jn\.?|jm\.?|jemanden|jemandem|jemand|etwas|man|jdn\.?|jd\.?)(\s)', r'\1', s)
-            return s.strip()
-        t2 = strip_ph(t)
-        for alt in alts:
-            a2 = strip_ph(alt)
-            # Komponente der Lösung exakt getippt (nach Platzhalter-Strip)
-            if a2 == t2 and a2:
-                return 'half'
-            if len(a2) >= 5 and a2 == t2:
-                return 'half'
-            if len(a2) >= 6 and _levenshtein(t2, a2) <= 1:
-                return 'half'
-    # 3) HALF c): nah dran (2 Tippfehler) bei langen Wörtern
-    for alt in alts:
-        if len(alt) >= 8 and _levenshtein(t, alt) <= 2:
-            return 'half'
-    return 'no'
+    return _written_eval(answer, text)['verdict']
 
 
 def _written_ok(answer, text):
-    return _written_cmp(answer, text) == 'full'
+    return _written_eval(answer, text)['verdict'] == 'full'
 
 
 def _make_write_session(book, kid, chapters, qtype, count, nonce, from_n=None, to_n=None):
@@ -1969,18 +1990,17 @@ class Handler(_AuthGateMixin, BaseHTTPRequestHandler):
         if entry is None:
             self._json({'error': 'Schreib-Sitzung abgelaufen – bitte neu starten'}, 404)
             return
-        correct = _written_ok(entry['answer'], text)
-        verdict = _written_cmp(entry['answer'], text)
+        ev = _written_eval(entry['answer'], text)
+        verdict = ev['verdict']
+        correct = verdict == 'full'
         half = verdict == 'half'
-        # Groß-/Kleinschreibung-Hinweis: korrekt, aber Schreibung abweichend
+        # Groß-/Kleinschreibung-Hinweis: nur wenn GENAU die angezeigte Lösung getippt
+        # wurde und nur die Schreibung abweicht (sonst kommt bei Varianten Unsinn raus)
         caps_note = ''
+        ref = str(entry['answer'] or '')
         if correct:
-            t_naked = re.sub(r'\s+', ' ', str(text or '')).strip()
-            ref = entry['answer']
-            # exakt-gleich (case-sensitiv, ohne Rauschzeichen)?
-            def _naked(s):
-                return re.sub(r'\s+', ' ', str(s or '')).strip().rstrip('.,;:!?…')
-            if _naked(t_naked) != _naked(ref):
+            naked = re.sub(r'\s+', ' ', str(text or '')).strip().rstrip('.,;:!?…')
+            if naked.casefold() == ref.casefold() and naked != ref:
                 caps_note = ref
         if not correct:
             wrongs = sess.setdefault('wrong', [])
