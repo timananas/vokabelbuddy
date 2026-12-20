@@ -507,6 +507,8 @@ window.fetch = function(...args){
 };
 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Sprache je Buch (FR = Découvertes-Reihe) für die Hinweis-Texte:
+const VB_L=()=>(/^(decouvertes|fr)/.test(book||'')?'Französisch':'Englisch');
 let META=null, book='', kid='';  // Kontext kommt in init() aus dem Per-User-Speicher (_ctxGet)
 let ME=null; // {user, role, kid} vom Server (Auth) — Kids-Pflichtkontext
 // ---- PER-USER-KONTEXT (Leichen-Schutz): kid/book hängen an DEM ANGEMELDETEN USER —
@@ -1288,14 +1290,14 @@ function renderQ(){
   $('quizState').textContent=label;
   $('pfill').style.width=`${pct}%`;
   $('skipBtn').classList.remove('hidden');
-  const dirq=q.direction==='de2en'?'Wie sagt man das auf <b>Englisch</b>?':'Was heißt das auf <b>Deutsch</b>?';
+  const dirq=q.direction==='de2en'?'Wie sagt man das auf <b>${VB_L()}</b>?':'Was heißt das auf <b>Deutsch</b>?';
   const byk=(META.kids.find(k=>k.id===kid)||{name:''}).name;
   if(q.kind==='write'){
     // Schreiben-Item mitten im Mixed-Quiz
     $('qbox').innerHTML=`
       <div class="qmeta">Ch. ${esc(q.chapter)} · Pos. ${esc(q.pos)} · ${esc(byk)}${q.kind?' · ✍️ tippen':''}</div>
       <div class="qword">${esc(q.prompt)}</div>
-      <div class="qhint">${q.direction==='de2en'?'Schreib das auf <b>Englisch</b>':'Schreib das auf <b>Deutsch</b>'}</div>
+      <div class="qhint">${q.direction==='de2en'?'Schreib das auf <b>${VB_L()}</b>':'Schreib das auf <b>Deutsch</b>'}</div>
       <div class="wq"><input id="mxInput" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Antwort eintippen…">
       <button id="mxCheck" class="start" style="margin-top:10px; padding:12px; font-size:1rem">Prüfen (Enter)</button>
       <div id="mxFB" class="wfb"></div></div>`;
@@ -1523,7 +1525,7 @@ function renderWrite(preserve){
   $('wFeedback').textContent=''; $('wFeedback').className='wfb';
   $('wPrompt').textContent=it.prompt;
   $('wMeta').textContent=`Schreiben ${qix+1} / ${items.length} · Ch. ${it.chapter} · ${score} richtig`;
-  $('wHint').innerHTML=it.direction==='de2en'?'Wie sagt man das auf <b>Englisch</b>?':'Was heißt das auf <b>Deutsch</b>?';
+  $('wHint').innerHTML=it.direction==='de2en'?'Wie sagt man das auf <b>${VB_L()}</b>?':'Was heißt das auf <b>Deutsch</b>?';
   $('pfill').style.width=`${(qix/items.length)*100}%`;
   setTimeout(()=>$('wInput').focus(), 60);
   if(same){ try{ const L=$('wInput').value.length; $('wInput').setSelectionRange(L,L); }catch(e){} }
