@@ -1204,6 +1204,7 @@ class Handler(_AuthGateMixin, BaseHTTPRequestHandler):
                 target_kid = (kid_qs.get('kid') or [''])[0] or (me['kid'] if me and me['role']=='kid' else '')
                 # Reihen-Wahl Auflösung — Ziel-Kind zuerst (Eltern-Perspektive), dann
                 # der eingeloggte Nutzer selbst, dann Bestand 'access':
+                auth_load()
                 kid_map = AUTH_MEM.get('kid_series', {})
                 user_map = AUTH_MEM.get('user_series', {})
                 kid_choice = kid_map.get(target_kid) if target_kid else ''
