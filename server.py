@@ -50,9 +50,15 @@ BOOKS = [
     {'id': 'headlight4', 'name': 'Headlight 4', 'desc': 'Cornelsen · Klasse 8', 'series': 'headlight'},
     {'id': 'headlight5', 'name': 'Headlight 5', 'desc': 'Cornelsen · Klasse 9', 'series': 'headlight'},
     {'id': 'headlight6', 'name': 'Headlight 6', 'desc': 'Cornelsen · Klasse 10', 'series': 'headlight'},
+    {'id': 'decouvertes1', 'name': 'Découvertes 1', 'desc': 'Klett jaune · Französisch', 'series': 'decouvertes'},
+    {'id': 'decouvertes2', 'name': 'Découvertes 2', 'desc': 'Klett jaune · Französisch', 'series': 'decouvertes'},
+    {'id': 'decouvertes3', 'name': 'Découvertes 3', 'desc': 'Klett jaune · Französisch', 'series': 'decouvertes'},
+    {'id': 'decouvertes4', 'name': 'Découvertes 4', 'desc': 'Klett jaune · Französisch', 'series': 'decouvertes'},
+    {'id': 'decouvertes5', 'name': 'Découvertes 5', 'desc': 'Klett jaune · Französisch', 'series': 'decouvertes'},
 ]
 SERIES = [
     {'id': 'access', 'name': 'Access (Cornelsen)'},
+    {'id': 'decouvertes', 'name': 'Découvertes (Klett, Französisch)'},
     {'id': 'greenline', 'name': 'Green Line (Klett G9)'},
     {'id': 'headlight', 'name': 'Headlight (Cornelsen)'},
 ]
