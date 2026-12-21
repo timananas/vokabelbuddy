@@ -19,7 +19,7 @@
     ],
     [
      "être de bonne humeur",
-     "guter Laune sein, gute Laune haben to be in a good mood"
+     "guter Laune sein; gute Laune haben"
     ],
     [
      "un concours",
@@ -147,7 +147,7 @@
     ],
     [
      "On attend que ça passe.",
-     "Man wartet, bis es vorbeigeht"
+     "Man wartet, bis es vorbeigeht."
     ],
     [
      "ensuite",
@@ -195,7 +195,7 @@
     ],
     [
      "Il est très dansant.",
-     "Er eignet sich gut zum Tanzen"
+     "Er eignet sich gut zum Tanzen."
     ],
     [
      "un livre spécialisé",
@@ -333,7 +333,7 @@
     ],
     [
      "jaloux/jalouse de qn",
-     "eifersüchtig auf jdn"
+     "eifersüchtig auf jdn."
     ],
     [
      "à cause de qn/qc",
@@ -509,7 +509,7 @@
     ],
     [
      "Ça va s’arranger.",
-     "Das wird schon wieder"
+     "Das wird schon wieder."
     ],
     [
      "un pickpocket",
@@ -530,6 +530,110 @@
     [
      "il y a deux semaines",
      "(jetzt) vor zwei Wochen"
+    ],
+    [
+     "donc",
+     "also"
+    ],
+    [
+     "manquer",
+     "fehlen"
+    ],
+    [
+     "éclater de rire",
+     "in Gelächter ausbrechen"
+    ],
+    [
+     "une armoire",
+     "ein Schrank"
+    ],
+    [
+     "à moitié",
+     "zur Hälfte"
+    ],
+    [
+     "cacher qc",
+     "etw. verstecken"
+    ],
+    [
+     "un pas",
+     "ein Schritt"
+    ],
+    [
+     "de près",
+     "aus der Nähe; von Nahem"
+    ],
+    [
+     "dénoncer qn",
+     "jdn. verraten"
+    ],
+    [
+     "autour de qn/qc",
+     "um jdn./etw. herum"
+    ],
+    [
+     "soupçonner qn de qc",
+     "jdn. einer Sache verdächtigen"
+    ],
+    [
+     "un vol",
+     "hier: ein Diebstahl; ein Raub"
+    ],
+    [
+     "chaque fois que",
+     "jedesmal wenn"
+    ],
+    [
+     "pâle/pâle",
+     "bleich"
+    ],
+    [
+     "vers",
+     "gegen; in Richtung"
+    ],
+    [
+     "pardonner qc à qn",
+     "jdm. etw. verzeihen"
+    ],
+    [
+     "accuser qn",
+     "jdn. anklagen"
+    ],
+    [
+     "une trace de sang",
+     "eine Blutspur"
+    ],
+    [
+     "un indice",
+     "ein Anzeichen; eine Spur"
+    ],
+    [
+     "la police",
+     "die Polizei"
+    ],
+    [
+     "un policier",
+     "ein Polizist"
+    ],
+    [
+     "un espion",
+     "ein Spion"
+    ],
+    [
+     "un assassin",
+     "ein Mörder"
+    ],
+    [
+     "un meurtre",
+     "ein Mord"
+    ],
+    [
+     "il est mort",
+     "er ist tot"
+    ],
+    [
+     "elle est morte",
+     "sie ist tot"
     ]
    ]
   },
@@ -639,7 +743,7 @@
     ],
     [
      "rater qc (fam.)",
-     "etw. verpassen, verpfuschen, nicht to miss sth schaffen"
+     "etw. verpassen; verpfuschen; nicht schaffen"
     ],
     [
      "une soirée",
@@ -647,7 +751,7 @@
     ],
     [
      "s’occuper de qn/qc",
-     "sich beschäftigen mit jdm./etw, sich kümmern um jdn./etw"
+     "sich beschäftigen mit jdm./etw.; sich kümmern um jdn./etw."
     ],
     [
      "soupirer",
@@ -667,7 +771,7 @@
     ],
     [
      "s’informer sur qc",
-     "sich informieren über etw"
+     "sich informieren über etw."
     ],
     [
      "un hôpital",
@@ -903,7 +1007,7 @@
     ],
     [
      "être fort(e) en",
-     "gut sein in etw"
+     "gut sein in etw."
     ],
     [
      "une langue",
@@ -989,7 +1093,7 @@
     ],
     [
      "un correspondant/une correspondante",
-     "ein Brieffreund/eine Brieffreundin, a penfriend ein Austauschpartner/eine Austauschpartnerin"
+     "ein Brieffreund/eine Brieffreundin; ein Austauschpartner/eine Austauschpartnerin"
     ],
     [
      "l’Office franco-allemand pour la jeunesse (m.)",
@@ -1057,7 +1161,7 @@
     ],
     [
      "près de qn/qc",
-     "nahe bei jdm./etw"
+     "nahe bei jdm./etw."
     ],
     [
      "un château",
@@ -1233,51 +1337,51 @@
     ],
     [
      "C’est chiant!",
-     "Das ist sehr unangenehm"
+     "Das ist sehr unangenehm."
     ],
     [
      "C’est très désagréable.",
-     "Das ist sehr unangenehm"
+     "Das ist sehr unangenehm."
     ],
     [
      "Ça craint!",
-     "Das ist gefährlich"
+     "Das ist gefährlich."
     ],
     [
      "C’est risqué.",
-     "Das ist gefährlich"
+     "Das ist gefährlich."
     ],
     [
      "Il est casse-pied.",
-     "Er ist eine Nervensäge"
+     "Er ist eine Nervensäge."
     ],
     [
      "Il est énervant.",
-     "Er ist eine Nervensäge"
+     "Er ist eine Nervensäge."
     ],
     [
      "Il flashe sur …",
-     "Er ist in … verliebt"
+     "Er ist in … verliebt."
     ],
     [
      "Il est amoureux de …",
-     "Er ist in … verliebt"
+     "Er ist in … verliebt."
     ],
     [
      "Il la drague.",
-     "Er macht ihr den Hof, Er flirtet mit ihr"
+     "Er macht ihr den Hof.; Er flirtet mit ihr."
     ],
     [
      "Il lui fait la cour.",
-     "Er macht ihr den Hof, Er flirtet mit ihr"
+     "Er macht ihr den Hof.; Er flirtet mit ihr."
     ],
     [
      "Je m’en fous!",
-     "Das ist mir egal"
+     "Das ist mir egal."
     ],
     [
      "Ça m’est égal.",
-     "Das ist mir egal"
+     "Das ist mir egal."
     ],
     [
      "J’hallucine!",
@@ -1289,7 +1393,7 @@
     ],
     [
      "C’est branché.",
-     "Das ist in Mode, Das ist „in“"
+     "Das ist in Mode.; Das ist „in“."
     ],
     [
      "l’aprèm",
@@ -1453,15 +1557,15 @@
     ],
     [
      "J’ai cassé le …",
-     "Ich habe … kaputt gemacht"
+     "Ich habe … kaputt gemacht."
     ],
     [
      "C’est de ma faute.",
-     "Das ist meine Schuld"
+     "Das ist meine Schuld."
     ],
     [
      "Je me suis trompé de …",
-     "Ich habe mich in … geirrt"
+     "Ich habe mich in … geirrt."
     ],
     [
      "débarrasser (la table)",
@@ -1538,6 +1642,342 @@
     [
      "un village",
      "ein Dorf"
+    ],
+    [
+     "Houndé",
+     "Stadt in Burkina Faso"
+    ],
+    [
+     "Ouagadougou",
+     "Hauptstadt von Burkina Faso"
+    ],
+    [
+     "une case",
+     "eine Hütte"
+    ],
+    [
+     "un point d’eau",
+     "eine Wasserstelle; hier: eine Zapfstelle für Trinkwasser"
+    ],
+    [
+     "un manque",
+     "ein Mangel"
+    ],
+    [
+     "cultiver qc",
+     "etw. anbauen"
+    ],
+    [
+     "le coton",
+     "die Baumwolle"
+    ],
+    [
+     "un producteur/une productrice",
+     "ein Produzent/eine Produzentin"
+    ],
+    [
+     "une école primaire",
+     "eine Grundschule"
+    ],
+    [
+     "une comédie",
+     "eine Komödie"
+    ],
+    [
+     "le FESPACO (Festival panafricain du cinéma et de la télévision de Ouagadougou)",
+     "das FESPACO (afrikanisches Filmfestival)"
+    ],
+    [
+     "un conte",
+     "ein Märchen"
+    ],
+    [
+     "une bande",
+     "eine Bande; eine Clique"
+    ],
+    [
+     "quotidien/quotidienne",
+     "täglich"
+    ],
+    [
+     "l’optimisme )m.(",
+     "der Optimismus"
+    ],
+    [
+     "le système D (fam.)",
+     "ein Kniff; ein Trick; die Kunst, sich zu helfen zu wissen"
+    ],
+    [
+     "remplacer qc",
+     "etw. ersetzen"
+    ],
+    [
+     "le nord",
+     "der Norden"
+    ],
+    [
+     "une frontière",
+     "eine Grenze"
+    ],
+    [
+     "une rivière",
+     "ein Fluss"
+    ],
+    [
+     "l’économie )f.(",
+     "die Wirtschaft"
+    ],
+    [
+     "Nouméa",
+     "größte Stadt der neukaledonischen the biggest town of the New Inselgruppe"
+    ],
+    [
+     "un archipel",
+     "ein Archipel; eine Inselgruppe"
+    ],
+    [
+     "rare/rare",
+     "selten"
+    ],
+    [
+     "un côté",
+     "eine Seite; hier: was … betrifft"
+    ],
+    [
+     "un loisir",
+     "eine Freizeitbeschäftigung; ein Hobby"
+    ],
+    [
+     "les loisirs (m.)",
+     "die Freizeit"
+    ],
+    [
+     "une pièce (de théâtre)",
+     "ein (Theater-)Stück"
+    ],
+    [
+     "le centre culturel Tjibaou",
+     "Zentrum für die Kultur der Kanak in Noumea, Neukaledonien"
+    ],
+    [
+     "vouloir dire",
+     "bedeuten; heißen; meinen"
+    ],
+    [
+     "occidental/occidentale/occident aux/occidentales",
+     "abendländisch; westlich"
+    ],
+    [
+     "un individu",
+     "ein Individuum; eine einzelne Person"
+    ],
+    [
+     "une exploitation",
+     "eine Nutzung; ein Abbau"
+    ],
+    [
+     "le nickel",
+     "das Nickel (Metall)"
+    ],
+    [
+     "polluer qc",
+     "etw. verschmutzen"
+    ],
+    [
+     "former qc",
+     "etw. formen; bilden"
+    ],
+    [
+     "la littérature",
+     "die Literatur"
+    ],
+    [
+     "l’administration )f.(",
+     "die Verwaltung"
+    ],
+    [
+     "être producteur de …",
+     "Produzent von … sein"
+    ],
+    [
+     "l’exploitation de )f.( )nickel(",
+     "der Abbau von (Nickel)"
+    ],
+    [
+     "l’Asie )f.(",
+     "Asien"
+    ],
+    [
+     "asiatique/asiatique",
+     "asiatisch"
+    ],
+    [
+     "l’Amérique du Nord )f.(",
+     "Nordamerika"
+    ],
+    [
+     "nord-américan/nord-américaine",
+     "nordamerikanisch"
+    ],
+    [
+     "l’Amérique du Sud )f.(",
+     "Südamerika"
+    ],
+    [
+     "sud-américain/sud-américaine",
+     "südamerikanisch"
+    ],
+    [
+     "l’Australie )f.(",
+     "Australien"
+    ],
+    [
+     "australien/australienne",
+     "australisch"
+    ],
+    [
+     "l’Océanie )f.(",
+     "Ozeanien"
+    ],
+    [
+     "océanien/océanienne",
+     "ozeanisch"
+    ],
+    [
+     "l’Autriche )f.(",
+     "Österreich"
+    ],
+    [
+     "autrichien/autrichienne",
+     "österreichisch"
+    ],
+    [
+     "la Chine",
+     "China"
+    ],
+    [
+     "chinois/chinoise",
+     "chinesisch"
+    ],
+    [
+     "ivoirien/ivoirienne",
+     "(aus/von) der Elfenbeinküste"
+    ],
+    [
+     "l’Espagne )f.(",
+     "Spanien"
+    ],
+    [
+     "espagnol/espagnole",
+     "spanisch"
+    ],
+    [
+     "les Etats-Unis (m.) (pl.)",
+     "die USA"
+    ],
+    [
+     "américain/américaine",
+     "amerikanisch"
+    ],
+    [
+     "la Grande-Bretagne",
+     "Großbritannien"
+    ],
+    [
+     "britannique/britannique",
+     "britisch"
+    ],
+    [
+     "la Grèce",
+     "Griechenland"
+    ],
+    [
+     "grec/grecque",
+     "griechisch"
+    ],
+    [
+     "la Hongrie",
+     "Ungarn"
+    ],
+    [
+     "hongrois/hongroise",
+     "ungarisch"
+    ],
+    [
+     "l’Irlande )f.(",
+     "Irland"
+    ],
+    [
+     "irlandais/irlandaise",
+     "irisch"
+    ],
+    [
+     "l’Italie )f.(",
+     "Italien"
+    ],
+    [
+     "italien/italienne",
+     "italienisch"
+    ],
+    [
+     "le Japon",
+     "Japan"
+    ],
+    [
+     "japonais/japonaise",
+     "japanisch"
+    ],
+    [
+     "les Pays-Bas (m.) (pl.)",
+     "die Niederlande"
+    ],
+    [
+     "néerlandais/néerlandaise",
+     "niederländisch"
+    ],
+    [
+     "hollandais/hollandaise",
+     "holländisch"
+    ],
+    [
+     "la Pologne",
+     "Polen"
+    ],
+    [
+     "polonais/polonaise",
+     "polnisch"
+    ],
+    [
+     "la Roumanie",
+     "Rumänien"
+    ],
+    [
+     "roumain/roumaine",
+     "rumänisch"
+    ],
+    [
+     "la Russie",
+     "Russland"
+    ],
+    [
+     "russe/russe",
+     "russisch"
+    ],
+    [
+     "la Suède",
+     "Schweden"
+    ],
+    [
+     "suédois/suédoise",
+     "schwedisch"
+    ],
+    [
+     "la Turquie",
+     "die Türkei"
+    ],
+    [
+     "turc/turque",
+     "türkisch"
     ]
    ]
   },
@@ -1591,7 +2031,7 @@
     ],
     [
      "le Québec",
-     "Quebec (Provinz im Osten Kanadas) Quebec"
+     "Quebec (Provinz im Osten Kanadas)"
     ],
     [
      "le Maroc",
@@ -1771,7 +2211,7 @@
     ],
     [
      "le Saint-Laurent",
-     "der Sankt-Lorenz-Strom (nach dem the Saint Lawrence River Mississippi und dem Missouri drittgrößter Strom in Nordamerika)"
+     "der Sankt-Lorenz-Strom (nach dem Mississippi und dem Missouri drittgrößter Strom in Nordamerika)"
     ],
     [
      "un lac",
@@ -1919,7 +2359,7 @@
     ],
     [
      "grâce à qn/qc",
-     "durch jdn./etw"
+     "durch jdn./etw."
     ],
     [
      "une science",
@@ -2171,11 +2611,11 @@
     ],
     [
      "s’engager pour qc",
-     "sich einsetzen für etw"
+     "sich einsetzen für etw."
     ],
     [
      "les Enfoirés",
-     "Name einer Veranstaltungsreihe und einer Gruppe französischer Prominenter, die zugunsten der Organisation Les Restos du Cœur auftritt"
+     "Name einer Veranstaltungsreihe und einer Gruppe französischer Prominenter, die zugunsten der Organisation Les Restos du Cœur auftritt."
     ],
     [
      "au profit de",
@@ -2347,7 +2787,7 @@
     ],
     [
      "s’indigner de qc",
-     "sich empören über etw"
+     "sich empören über etw."
     ],
     [
      "un écrivain/une femme écrivain",
@@ -2448,6 +2888,58 @@
     [
      "être abandonné(e)",
      "verlassen sein"
+    ],
+    [
+     "la Méditerranée",
+     "das Mittelmeer"
+    ],
+    [
+     "un culte",
+     "ein Kult"
+    ],
+    [
+     "exister",
+     "existieren; geben"
+    ],
+    [
+     "Jésus-Christ",
+     "Jesus Christus"
+    ],
+    [
+     "un port",
+     "ein Hafen"
+    ],
+    [
+     "multiculturel/multiculturelle",
+     "multikulturell"
+    ],
+    [
+     "absolument",
+     "absolut; unbedingt"
+    ],
+    [
+     "la Canebière",
+     "Prachtstraße in Marseille"
+    ],
+    [
+     "long d’/longue d’ 1 km",
+     "1 km lang"
+    ],
+    [
+     "le château d’If",
+     "Festung auf einer kleinen Insel vor Marseille"
+    ],
+    [
+     "une grotte",
+     "eine Höhle"
+    ],
+    [
+     "la grotte Cosquer",
+     "Höhle in der Nähe von Marseille"
+    ],
+    [
+     "la peinture",
+     "die Malerei; hier: die Felszeichnung painting; here: a rock engraving"
     ]
    ]
   }
