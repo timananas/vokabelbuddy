@@ -54,6 +54,8 @@ h1{font-size:1.5rem; margin:6px 0 2px; display:flex; align-items:center; gap:10p
 .kid{border:1.5px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px;
   padding:7px 14px; font-size:.9rem; font-weight:600; cursor:pointer}
 .kid.on{color:#fff; border-color:transparent}
+.serchip{border:1.5px solid var(--line); background:var(--card); border-radius:999px; padding:7px 14px; font-size:.9rem; font-weight:600; cursor:pointer; color:var(--text)}
+.serchip.on{color:#fff; border-color:transparent; background:var(--accent)}
 .books{display:flex; gap:8px; margin-bottom:14px}
 .book{flex:1; border:1.5px solid var(--line); background:var(--card); border-radius:12px; padding:10px 12px;
   cursor:pointer; text-align:left; color:var(--ink)}
@@ -267,6 +269,7 @@ body{overflow-x:hidden}
 
   <section id="viewHome">
     <h2>Englischbuch</h2>
+    <div class="row kids" id="seriesRow" style="margin-bottom:6px"></div>
     <div class="books" id="books"></div>
     <h2 id="chHead">Kapitel</h2>
     <div class="chapters" id="chapters"></div>
@@ -521,7 +524,8 @@ function vbLangUI(){
     if(h) h.textContent=(S==='FR'?'Französischbuch':'Englischbuch');
   }catch(e){ console.warn('vbLangUI', e); }
 }
-let META=null, book='', kid='';  // Kontext kommt in init() aus dem Per-User-Speicher (_ctxGet)
+let META=null, book='', kid='';
+let __seri='';  // aktuell gewählte Reihe (nur bei multi-Reihen-Kids sichtbar)  // Kontext kommt in init() aus dem Per-User-Speicher (_ctxGet)
 let ME=null; // {user, role, kid} vom Server (Auth) — Kids-Pflichtkontext
 // ---- PER-USER-KONTEXT (Leichen-Schutz): kid/book hängen an DEM ANGEMELDETEN USER —
 // key = vb_ctx_<user>. Stale-Auswahl eines anderen Kontos ist strukturell unmöglich;
@@ -925,50 +929,46 @@ document.addEventListener('click', async e=>{
   }catch(e){ b.classList.toggle('on'); $('paNote').textContent='Offline'; }
 });
 async function loadParentSeries(){
-  // Zeilen: für JEDES eigene Kind (window.__kids) eine Reihe-Wahl (aus /api/meta je Kid).
+  // Zeilen: für JEDES eigenes Kind Checkbox-Chips je Reihe (Multi-Zuweisung).
   const box=$('seriesKidRows'); if(!box) return;
   const kids=(META.kids||[]).filter(k=>ME && (ME.kids||[]).includes(k.id));
   if(!kids.length){ box.innerHTML='<div style="color:var(--muted)">Keine Kinder zugewiesen.</div>'; return; }
-  // Reihe-Infos aus META:
   const rows = await Promise.all(kids.map(async k => {
-    // je Kid die aktuelle Reihe laden:
     try{
       const r=await (await fetch('/api/meta?kid='+encodeURIComponent(k.id))).json();
-      return {kid:k, cur:r.series_current||'access'};
-    }catch(e){ return {kid:k, cur:'access'}; }
+      return {kid:k, allowed:r.series_allowed||[r.series_current||'access'], cur:r.series_current||'access'};
+    }catch(e){ return {kid:k, allowed:['access'], cur:'access'}; }
   }));
-  box.innerHTML = rows.map(({kid,cur}) => `
-    <div class="kidser" style="margin-bottom:10px">
-      <div style="font-size:.85rem; color:var(--muted); margin-bottom:4px">${esc(kid.name)} (${esc(kid.id)})</div>
-      <div style="display:flex; gap:8px">
-        <select class="kserSel" data-kid="${esc(kid.id)}" style="flex:1">
-          ${META.series.map(s=>`<option value="${esc(s.id)}"${s.id===cur?' selected':''}>${esc(s.name)}</option>`).join('')}
-        </select>
-        <button class="msave kserGo" data-kid="${esc(kid.id)}" style="width:auto; padding:8px 14px">Setzen</button>
+  box.innerHTML = rows.map(({kid, allowed}) => `
+    <div class="kidser" style="margin-bottom:12px">
+      <div style="font-size:.85rem; color:var(--muted); margin-bottom:4px">${esc(kid.name)} (${esc(kid.id)}) — Reihen (klicken = zuweisen/entziehen):</div>
+      <div class="kserChips" data-kid="${esc(kid.id)}" style="display:flex; gap:8px; flex-wrap:wrap">
+        ${META.series.map(s=>`<button class="serchip kserChip${allowed.includes(s.id)?' on':''}" data-kid="${esc(kid.id)}" data-ser="${esc(s.id)}" style="width:auto">${esc(s.name)}</button>`).join('')}
       </div>
     </div>`).join('');
-  // Handler:
-  box.querySelectorAll('.kserGo').forEach(btn=>{
-    btn.onclick=async()=>{
-      const kidId=btn.getAttribute('data-kid');
-      const selV=box.querySelector('.kserSel[data-kid="'+kidId+'"]').value;
+  box.querySelectorAll('.kserChip').forEach(chip=>{
+    chip.onclick=async()=>{
+      const kidId=chip.getAttribute('data-kid');
+      const host=box.querySelector('.kserChips[data-kid="'+kidId+'"]');
+      const nowOn=!chip.classList.contains('on');
+      const list=[...host.querySelectorAll('.kserChip')].filter(x=>x===chip ? nowOn : x.classList.contains('on')).map(x=>x.getAttribute('data-ser'));
+      if(list.length){ chip.classList.toggle('on', nowOn); }
+      else { chip.classList.add('on'); $('seriesNote').textContent='⚠️ Mindestens eine Reihe muss bleiben.'; return; }
       $('seriesNote').textContent='…';
       try{
         const resp=await fetch('/api/kid/series',{method:'POST',headers:{'Content-Type':'application/json'},
-          body:JSON.stringify({kid:kidId, series:selV})});
+          body:JSON.stringify({kid:kidId, series:list.join(','), mode:'set'})});
         const r=await resp.json().catch(()=>({}));
         if(r.ok){
-          $('seriesNote').textContent='✅ Reihe für '+kidId+' gesetzt: '+selV;
-          // wenn das Ziel-Kid der gerade aktive Kontext ist → Buch/Kapitel neu laden:
+          $('seriesNote').textContent='✅ Reihen für '+kidId+': '+list.join(', ');
           if(kid===kidId){
             META=await (await fetch('/api/meta?kid='+encodeURIComponent(kidId))).json();
             book = META.books.some(b=>b.id===book) ? book : (META.books[0]?.id||book);
-            _ctxSet({book});
+            _ctxSet({book}); __seri='';
             chapters=[]; sel.clear(); drawBooks(); loadChapters();
-            $('seriesNote').textContent='✅ '+ (META.books[0]?META.books[0].name:'') +' aktiv für '+kidId;
           }
-        } else $('seriesNote').textContent='⚠️ '+(r.error||'konnte Reihe nicht setzen');
-      }catch(e){ $('seriesNote').textContent='⚠️ Server nicht erreichbar'; }
+        } else { chip.classList.toggle('on'); $('seriesNote').textContent='⚠️ '+(r.error||'konnte Reihen nicht setzen'); }
+      }catch(e){ chip.classList.toggle('on'); $('seriesNote').textContent='⚠️ Server nicht erreichbar'; }
     };
   });
 }
@@ -1114,18 +1114,47 @@ function drawKids(){
       if(db&&META.books.some(x=>x.id===db)){ book=db; }
       else book = META.books.some(x=>x.id===book) ? book : (META.books[0]?.id||book);
       _ctxSet({kid, book});
+      __seri='';
       drawKids(); drawBooks(); loadChapters();
     };
     host.appendChild(b);
   }
 }
 function drawBooks(){
+  const ser=[...new Set(META.books.map(b=>b.series||'access'))];
+  const multi=ser.length>1;
+  const row=$('seriesRow');
+  if(!multi){
+    if(row){ row.classList.add('hidden'); row.innerHTML=''; row.dataset.built=''; }
+    __seri='';
+  } else {
+    const curser=(META.books.find(b=>b.id===book)||{}).series||ser[0];
+    if(!__seri || !ser.includes(__seri)) __seri=ser.includes(curser)?curser:ser[0];
+    if(row){
+      const key=ser.join('|');
+      if(row.dataset.built!==key){
+        const nm=s=>((META.series||[]).find(x=>x.id===s)||{}).name||s;
+        row.innerHTML=ser.map(s=>`<button class="serchip${s===__seri?' on':''}" data-ser="${esc(s)}">${esc(nm(s))}</button>`).join('');
+        row.dataset.built=key;
+        [...row.querySelectorAll('.serchip')].forEach(ch=>ch.onclick=()=>{
+          __seri=ch.dataset.ser;
+          const first=META.books.find(b=>(b.series||'access')===__seri);
+          if(first){ book=first.id; _ctxSet({book}); }
+          drawBooks(); loadChapters();
+        });
+      } else {
+        [...row.querySelectorAll('.serchip')].forEach(ch=>ch.classList.toggle('on', ch.dataset.ser===__seri));
+      }
+      row.classList.remove('hidden');
+    }
+  }
   $('books').innerHTML='';
-  for(const b of META.books){
+  const show=META.books.filter(b=>!multi || (b.series||'access')===__seri);
+  for(const b of show){
     const el=document.createElement('button');
     el.className='book'+(b.id===book?' on':'');
     el.innerHTML=`<b>${esc(b.name)}</b><small>${esc(b.desc||'')}</small>`;
-    el.onclick=()=>{ book=b.id; _ctxSet({book}); drawBooks(); loadChapters(); };
+    el.onclick=()=>{ book=b.id; __seri=b.series||'access'; _ctxSet({book}); drawBooks(); loadChapters(); };
     $('books').appendChild(el);
   }
 }

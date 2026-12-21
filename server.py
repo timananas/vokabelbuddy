@@ -1221,6 +1221,7 @@ class Handler(_AuthGateMixin, BaseHTTPRequestHandler):
                             'kids': KIDS + extra_kids,
                             'series': SERIES,
                             'series_current': chosen,
+                            'series_allowed': allowed,
                             'target_kid': target_kid or None,
                             'default_book': DEFAULT_BOOKS})
             elif r == '/api/chapters':
@@ -1717,6 +1718,11 @@ class Handler(_AuthGateMixin, BaseHTTPRequestHandler):
                 mode = _norm(body.get('mode') or 'set')
                 cur = str(AUTH_MEM.setdefault('kid_series', {}).get(kid, '') or '')
                 cur_list = [s.strip() for s in cur.replace(';', ',').split(',') if s.strip()]
+                wants = [s.strip() for s in _norm(body.get('series') or '').replace(';', ',').split(',') if s.strip()]
+                if any(w not in ('access', 'greenline', 'headlight', 'decouvertes') for w in wants):
+                    self._json({'error': 'Unbekannte Reihe'}, 400)
+                    return
+                want = wants[0] if wants else want
                 if mode == 'add':
                     if want not in cur_list:
                         cur_list.append(want)
@@ -1724,8 +1730,8 @@ class Handler(_AuthGateMixin, BaseHTTPRequestHandler):
                     cur_list = [s for s in cur_list if s != want]
                     if not cur_list:
                         cur_list = ['access']
-                else:
-                    cur_list = [want]
+                elif mode == 'set':
+                    cur_list = wants
                 AUTH_MEM['kid_series'][kid] = ','.join(cur_list)
                 auth_save()
                 self._json({'ok': True, 'kid': kid, 'series': want, 'mode': mode})
