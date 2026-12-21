@@ -1,0 +1,2581 @@
+{
+ "version": 1,
+ "chapters": [
+  {
+   "num": 0,
+   "title": "Bienvenue",
+   "words": [
+    [
+     "Au début",
+     "Bienvenue!"
+    ],
+    [
+     "Salut! (fam.)",
+     "Hallo!, Grüß dich!, Tschüss!, Hallo!/Grüß dich!"
+    ],
+    [
+     "et",
+     "und"
+    ],
+    [
+     "toi",
+     "du (betont)"
+    ],
+    [
+     "moi",
+     "ich (betont)"
+    ],
+    [
+     "je m’appelle",
+     "ich heiße"
+    ],
+    [
+     "Ça va?",
+     "Wie geht’s?"
+    ],
+    [
+     "oui",
+     "ja"
+    ],
+    [
+     "merci",
+     "danke"
+    ],
+    [
+     "A plus! (fam.)",
+     "Bis später!"
+    ],
+    [
+     "Bonjour!",
+     "Guten Tag!"
+    ],
+    [
+     "Au revoir!",
+     "Auf Wiedersehen!"
+    ],
+    [
+     "un ami/une amie",
+     "ein Freund/eine Freundin"
+    ],
+    [
+     "Bonjour, les amis!",
+     "Guten Tag, Freunde!"
+    ],
+    [
+     "bien (adv.)",
+     "gut (Adv.)"
+    ],
+    [
+     "une chanson",
+     "ein Lied"
+    ],
+    [
+     "Venez!",
+     "Kommt! Aufforderung"
+    ],
+    [
+     "à",
+     "in, nach"
+    ],
+    [
+     "un copain/une copine (fam.)",
+     "ein Freund/eine Freundin"
+    ],
+    [
+     "à demain",
+     "bis morgen"
+    ],
+    [
+     "voilà",
+     "da ist, da sind"
+    ],
+    [
+     "une bise (fam.)",
+     "ein Kuss, ein Küsschen"
+    ],
+    [
+     "pour",
+     "für"
+    ],
+    [
+     "Quoi?",
+     "Was?"
+    ],
+    [
+     "Je pique une crise! (fam.)",
+     "Ich krieg die Krise"
+    ],
+    [
+     "vite (adv.)",
+     "schnell (Adv.)"
+    ],
+    [
+     "Appelle la police!",
+     "Ruf die Polizei!"
+    ],
+    [
+     "pas de dessert",
+     "kein Nachtisch"
+    ],
+    [
+     "dans le désert",
+     "in der Wüste"
+    ],
+    [
+     "aussi",
+     "auch"
+    ],
+    [
+     "un bonbon",
+     "ein Bonbon"
+    ],
+    [
+     "C’est bon!",
+     "Das ist gut!"
+    ],
+    [
+     "un croissant",
+     "ein Croissant Hörnchen"
+    ],
+    [
+     "un ballon",
+     "ein Ball"
+    ],
+    [
+     "un lapin",
+     "ein Kaninchen"
+    ],
+    [
+     "un volcan",
+     "ein Vulkan"
+    ],
+    [
+     "la main",
+     "die Hand"
+    ],
+    [
+     "un chien",
+     "ein Hund"
+    ],
+    [
+     "un crayon",
+     "ein Bleistift"
+    ],
+    [
+     "un éléphant",
+     "ein Elefant"
+    ],
+    [
+     "un enfant",
+     "ein Kind"
+    ],
+    [
+     "une maison",
+     "ein Haus"
+    ],
+    [
+     "un gratin",
+     "ein Auflauf Speise, Gericht"
+    ],
+    [
+     "mon petit chat",
+     "mein kleines Kätzchen"
+    ],
+    [
+     "un",
+     "eins"
+    ],
+    [
+     "deux",
+     "zwei"
+    ],
+    [
+     "trois",
+     "drei"
+    ],
+    [
+     "quatre",
+     "vier"
+    ],
+    [
+     "cinq",
+     "fünf"
+    ],
+    [
+     "six",
+     "sechs"
+    ],
+    [
+     "sept",
+     "sieben"
+    ],
+    [
+     "huit",
+     "acht"
+    ],
+    [
+     "neuf",
+     "neun"
+    ],
+    [
+     "dix",
+     "zehn"
+    ],
+    [
+     "onze",
+     "elf"
+    ],
+    [
+     "douze",
+     "zwölf"
+    ],
+    [
+     "un CDI",
+     "eine Schulbibliothek"
+    ],
+    [
+     "un café",
+     "ein Café"
+    ],
+    [
+     "une pharmacie",
+     "eine Apotheke"
+    ],
+    [
+     "un bureau de poste",
+     "ein Postamt"
+    ],
+    [
+     "un restaurant",
+     "ein Restaurant"
+    ],
+    [
+     "un parc",
+     "ein Park"
+    ],
+    [
+     "une boulangerie",
+     "eine Bäckerei"
+    ],
+    [
+     "un cinéma",
+     "ein Kino"
+    ],
+    [
+     "une médiathèque",
+     "eine Mediathek"
+    ],
+    [
+     "dans la rue",
+     "auf der Straße"
+    ]
+   ]
+  },
+  {
+   "num": 1,
+   "title": "Unité 1",
+   "words": [
+    [
+     "Paris",
+     "Hauptstadt Frankreichs"
+    ],
+    [
+     "Viens!",
+     "Komm! (Aufforderung)"
+    ],
+    [
+     "papa",
+     "Papa"
+    ],
+    [
+     "Miaou!",
+     "Miau!"
+    ],
+    [
+     "Ouah, ouah!",
+     "Wau, wau!"
+    ],
+    [
+     "S.P.A.",
+     "die S.P.A"
+    ],
+    [
+     "qui (Fragepronomen)",
+     "wer"
+    ],
+    [
+     "Qui est-ce?",
+     "Wer ist das?"
+    ],
+    [
+     "Attention!",
+     "Achtung!, Vorsicht!"
+    ],
+    [
+     "non",
+     "nein"
+    ],
+    [
+     "Pardon.",
+     "Entschuldigung"
+    ],
+    [
+     "Comment?",
+     "Wie? (Fragewort)"
+    ],
+    [
+     "ce/c’",
+     "das )z. B. in c’est = das ist …)"
+    ],
+    [
+     "c’est",
+     "das ist"
+    ],
+    [
+     "je suis",
+     "ich bin"
+    ],
+    [
+     "Tu t’appelles comment?",
+     "Wie heißt du?"
+    ],
+    [
+     "bizarre",
+     "komisch, merkwürdig"
+    ],
+    [
+     "un chat",
+     "eine Katze"
+    ],
+    [
+     "mais",
+     "aber"
+    ],
+    [
+     "ici",
+     "hier, hierher"
+    ],
+    [
+     "tu es",
+     "du bist"
+    ],
+    [
+     "de/d’",
+     "aus, von"
+    ],
+    [
+     "super (inv.)",
+     "super, toll"
+    ],
+    [
+     "un garçon",
+     "ein Junge"
+    ],
+    [
+     "une fille",
+     "ein Mädchen, eine Tochter"
+    ],
+    [
+     "il est",
+     "er ist"
+    ],
+    [
+     "elle est",
+     "sie ist"
+    ],
+    [
+     "fantastique",
+     "fantastisch, toll"
+    ],
+    [
+     "une dame",
+     "eine Dame, eine Frau"
+    ],
+    [
+     "un monsieur",
+     "ein Herr, ein Mann"
+    ],
+    [
+     "Strasbourg",
+     "Straßburg"
+    ],
+    [
+     "Nice",
+     "Nizza"
+    ],
+    [
+     "madame …",
+     "Frau …"
+    ],
+    [
+     "Bof! (fam.)",
+     "Na ja. ugs, Ach. ugs"
+    ],
+    [
+     "un cochon d’Inde",
+     "ein Meereschweinchen"
+    ],
+    [
+     "un poisson",
+     "ein Fisch"
+    ],
+    [
+     "un cheval/des chevaux",
+     "ein Pferd/Pferde"
+    ],
+    [
+     "une souris",
+     "eine Maus"
+    ],
+    [
+     "un cochon",
+     "ein Schwein"
+    ],
+    [
+     "un canari",
+     "ein Kanarienvogel"
+    ],
+    [
+     "un perroquet",
+     "ein Papagei"
+    ],
+    [
+     "un rat",
+     "eine Ratte"
+    ],
+    [
+     "une tortue",
+     "eine Schildkröte"
+    ],
+    [
+     "une perruche",
+     "ein Wellensittich"
+    ],
+    [
+     "un serpent",
+     "eine Schlange"
+    ],
+    [
+     "un hamster",
+     "ein Hamster"
+    ],
+    [
+     "A tout à l’heure!",
+     "Bis gleich!"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Unité 2",
+   "words": [
+    [
+     "un magasin",
+     "ein Geschäft, ein Laden"
+    ],
+    [
+     "un journal/des journaux",
+     "eine Zeitung, hier: ein Tagebuch"
+    ],
+    [
+     "une BD",
+     "ein Comic"
+    ],
+    [
+     "une affiche",
+     "ein Plakat, ein Poster"
+    ],
+    [
+     "Qu’est-ce que c’est?",
+     "Was ist das?"
+    ],
+    [
+     "à (Paris)",
+     "in, nach (Paris)"
+    ],
+    [
+     "une maison de la presse",
+     "ein Zeitschriften- und Schreibwarengeschäft"
+    ],
+    [
+     "que",
+     "was"
+    ],
+    [
+     "Que fait Léo?",
+     "Was macht Léo?"
+    ],
+    [
+     "regarder qc",
+     "etwas ansehen, etwas betrachten"
+    ],
+    [
+     "parler",
+     "sprechen"
+    ],
+    [
+     "avec",
+     "mit"
+    ],
+    [
+     "chercher qn/qc",
+     "jemanden/etwas suchen"
+    ],
+    [
+     "arriver",
+     "(an)kommen"
+    ],
+    [
+     "en français",
+     "auf Französisch"
+    ],
+    [
+     "un stylo",
+     "ein Füller, ein Kuli"
+    ],
+    [
+     "une gomme",
+     "ein Radiergummi"
+    ],
+    [
+     "un livre",
+     "ein Buch"
+    ],
+    [
+     "un cahier",
+     "ein Heft"
+    ],
+    [
+     "un truc (fam.)",
+     "ein Ding, eine Sache"
+    ],
+    [
+     "une trousse",
+     "ein Federmäppchen"
+    ],
+    [
+     "une feuille",
+     "ein Blatt"
+    ],
+    [
+     "un cartable",
+     "eine Schultasche"
+    ],
+    [
+     "un classeur",
+     "ein Ordner"
+    ],
+    [
+     "un sac à dos",
+     "ein Rucksack"
+    ],
+    [
+     "français/française",
+     "französisch"
+    ],
+    [
+     "écouter qn/qc",
+     "jemandem zuhören, etwas anhören"
+    ],
+    [
+     "trouver qn/qc",
+     "jemanden/etwas finden"
+    ],
+    [
+     "travailler",
+     "arbeiten"
+    ],
+    [
+     "porter qc",
+     "etwas tragen"
+    ],
+    [
+     "dans",
+     "in"
+    ],
+    [
+     "une rue",
+     "eine Straße"
+    ],
+    [
+     "entrer",
+     "eintreten, hereinkommen"
+    ],
+    [
+     "euh …",
+     "äh …"
+    ],
+    [
+     "là",
+     "da, dort"
+    ],
+    [
+     "Chut!",
+     "Pst!"
+    ],
+    [
+     "une école",
+     "eine Schule"
+    ],
+    [
+     "en vacances (f. pl.)",
+     "in den Ferien"
+    ],
+    [
+     "Tiens!",
+     "Sieh mal!, Schau mal!"
+    ],
+    [
+     "une grand-mère",
+     "eine Großmutter"
+    ],
+    [
+     "un carton",
+     "ein Karton"
+    ],
+    [
+     "Zut! (fam.)",
+     "Mist!, Verdammt!"
+    ],
+    [
+     "une catastrophe",
+     "eine Katastrophe"
+    ],
+    [
+     "il dit/elle dit",
+     "er sagt/sie sagt"
+    ],
+    [
+     "être",
+     "sein"
+    ],
+    [
+     "devant",
+     "vor (örtlich)"
+    ],
+    [
+     "habiter",
+     "wohnen"
+    ],
+    [
+     "la rue Nollet",
+     "Name einer Straße in Paris"
+    ],
+    [
+     "où",
+     "wo, wohin"
+    ],
+    [
+     "la rue Truffaut",
+     "Name einer Straße in Paris"
+    ],
+    [
+     "un t-shirt",
+     "ein T-Shirt"
+    ],
+    [
+     "le rugby",
+     "das Rugby (Ballspiel)"
+    ],
+    [
+     "le judo",
+     "das Judo"
+    ],
+    [
+     "Qu’est-ce que …?",
+     "Was …?"
+    ],
+    [
+     "le sport",
+     "der Sport"
+    ],
+    [
+     "la musique",
+     "die Musik"
+    ],
+    [
+     "un frère",
+     "ein Bruder"
+    ],
+    [
+     "une sœur",
+     "eine Schwester"
+    ],
+    [
+     "sympa",
+     "nett"
+    ],
+    [
+     "détester qn/qc",
+     "jemanden/etwas verabscheuen"
+    ],
+    [
+     "ça",
+     "das"
+    ],
+    [
+     "d’accord",
+     "einverstanden, o.k"
+    ],
+    [
+     "alors",
+     "nun, jetzt, dann"
+    ],
+    [
+     "Ouf!",
+     "Uff!"
+    ],
+    [
+     "aimer qn/qc",
+     "jemanden/etwas lieben, jemanden/etwas mögen"
+    ],
+    [
+     "le rock",
+     "die Rockmusik"
+    ],
+    [
+     "le foot(ball)",
+     "der Fußball (Sportart)"
+    ],
+    [
+     "un vélo",
+     "ein Fahrrad"
+    ],
+    [
+     "la techno",
+     "Techno (Musikstil)"
+    ],
+    [
+     "le rap",
+     "Rap (Musikstil)"
+    ],
+    [
+     "la gymnastique",
+     "das Turnen, die Gymnastik"
+    ],
+    [
+     "un saxophone",
+     "ein Saxophon"
+    ],
+    [
+     "un piano",
+     "ein Klavier, ein Piano"
+    ],
+    [
+     "un dessin",
+     "eine Zeichnung"
+    ],
+    [
+     "le basket(ball)",
+     "Basketball"
+    ],
+    [
+     "l’athlétisme )m.)",
+     "die Leichtathletik"
+    ],
+    [
+     "le roller",
+     "der Rollerskate, der Inliner, das Inlinerfahren"
+    ],
+    [
+     "le VTT",
+     "das Mountainbike"
+    ],
+    [
+     "la lecture",
+     "das Lesen"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Unité 3",
+   "words": [
+    [
+     "un anniversaire",
+     "ein Geburtstag"
+    ],
+    [
+     "une idée",
+     "eine Idee, ein Gedanke"
+    ],
+    [
+     "des",
+     "Plural (die Mehrzahl) von un und une"
+    ],
+    [
+     "un cadeau",
+     "ein Geschenk"
+    ],
+    [
+     "la FNAC",
+     "die FNAC"
+    ],
+    [
+     "bientôt",
+     "bald"
+    ],
+    [
+     "Ah, bon?",
+     "Ach ja?, Wirklich?"
+    ],
+    [
+     "une histoire",
+     "eine Geschichte"
+    ],
+    [
+     "ou",
+     "oder"
+    ],
+    [
+     "un ordinateur",
+     "ein Computer"
+    ],
+    [
+     "un CD/des CD",
+     "eine CD/CDs"
+    ],
+    [
+     "il y a",
+     "es gibt, es ist, es sind"
+    ],
+    [
+     "ensemble",
+     "gemeinsam, zusammen"
+    ],
+    [
+     "d’abord",
+     "zuerst"
+    ],
+    [
+     "Qu’est-ce qu’il y a?",
+     "Was gibt es?"
+    ],
+    [
+     "Bien sûr!",
+     "Sicherlich!, Na klar!, Selbstverständlich!"
+    ],
+    [
+     "préparer qc",
+     "etwas vorbereiten"
+    ],
+    [
+     "la France",
+     "Frankreich"
+    ],
+    [
+     "l’Allemagne )f.)",
+     "Deutschland"
+    ],
+    [
+     "en Allemagne",
+     "in Deutschland"
+    ],
+    [
+     "Allô?",
+     "Hallo? (am Telefon)"
+    ],
+    [
+     "un train",
+     "ein Zug"
+    ],
+    [
+     "Cologne",
+     "Köln"
+    ],
+    [
+     "demain",
+     "morgen"
+    ],
+    [
+     "ton/ta/tes",
+     "dein/deine"
+    ],
+    [
+     "mon/ma/mes",
+     "mein/meine"
+    ],
+    [
+     "C’est dommage.",
+     "Das ist schade"
+    ],
+    [
+     "inviter qn",
+     "jemanden einladen"
+    ],
+    [
+     "allemand",
+     "deutsch"
+    ],
+    [
+     "en allemand",
+     "auf Deutsch"
+    ],
+    [
+     "à bientôt",
+     "bis bald"
+    ],
+    [
+     "maman (f.)",
+     "Mama, Mutti"
+    ],
+    [
+     "une chambre",
+     "ein (Schlaf-)Zimmer"
+    ],
+    [
+     "une bougie",
+     "eine Kerze"
+    ],
+    [
+     "un gâteau/des gâteaux",
+     "ein Kuchen/Kuchen"
+    ],
+    [
+     "ranger qc",
+     "etwas aufräumen"
+    ],
+    [
+     "s’il te plaît",
+     "bitte (wenn man jemanden duzt)"
+    ],
+    [
+     "s’il vous plaît",
+     "bitte (wenn man jemanden siezt)"
+    ],
+    [
+     "maintenant",
+     "jetzt"
+    ],
+    [
+     "une affaire",
+     "eine Sache, eine Angelegenheit"
+    ],
+    [
+     "toujours",
+     "immer"
+    ],
+    [
+     "aujourd’hui",
+     "heute"
+    ],
+    [
+     "une famille",
+     "eine Familie"
+    ],
+    [
+     "les grands-parents (m.)",
+     "die Großeltern"
+    ],
+    [
+     "un grand-père",
+     "ein Großvater"
+    ],
+    [
+     "les parents (m.)",
+     "die Eltern"
+    ],
+    [
+     "un père",
+     "ein Vater"
+    ],
+    [
+     "une mère",
+     "eine Mutter"
+    ],
+    [
+     "un oncle",
+     "ein Onkel"
+    ],
+    [
+     "une tante",
+     "eine Tante"
+    ],
+    [
+     "un fils",
+     "ein Sohn"
+    ],
+    [
+     "une demi-sœur",
+     "eine Halbschwester"
+    ],
+    [
+     "un demi-frère",
+     "ein Halbbruder"
+    ],
+    [
+     "un cousin/une cousine",
+     "ein Cousin/eine Cousine"
+    ],
+    [
+     "décembre (m.)",
+     "Dezember"
+    ],
+    [
+     "son/sa/ses (+ Nomen)",
+     "sein/seine, ihr/ihre"
+    ],
+    [
+     "C’est ça?",
+     "Stimmt’s?"
+    ],
+    [
+     "encore",
+     "noch"
+    ],
+    [
+     "un DVD",
+     "eine DVD"
+    ],
+    [
+     "un jeu/des jeux",
+     "ein Spiel/Spiele"
+    ],
+    [
+     "un jeu vidéo/des jeux vidéo",
+     "ein Computerspiel/Computerspiele"
+    ],
+    [
+     "la faim",
+     "der Hunger"
+    ],
+    [
+     "avoir faim",
+     "Hunger haben"
+    ],
+    [
+     "manger qc",
+     "etwas essen"
+    ],
+    [
+     "souffler qc",
+     "etwas ausblasen"
+    ],
+    [
+     "puis",
+     "dann"
+    ],
+    [
+     "chanter",
+     "singen"
+    ],
+    [
+     "un an",
+     "ein Jahr"
+    ],
+    [
+     "avoir onze ans",
+     "elf Jahre alt sein"
+    ],
+    [
+     "l’envie )f.)",
+     "die Lust, das Verlangen"
+    ],
+    [
+     "avoir envie de faire qc",
+     "Lust haben, etwas zu tun"
+    ],
+    [
+     "sur",
+     "auf, über"
+    ],
+    [
+     "une surprise",
+     "eine Überraschung"
+    ],
+    [
+     "avoir",
+     "haben"
+    ],
+    [
+     "un mois",
+     "ein Monat"
+    ],
+    [
+     "une année",
+     "ein Jahr"
+    ],
+    [
+     "janvier (m.)",
+     "Januar"
+    ],
+    [
+     "février (m.)",
+     "Februar"
+    ],
+    [
+     "mars (m.)",
+     "März"
+    ],
+    [
+     "avril (m.)",
+     "April"
+    ],
+    [
+     "mai (m.)",
+     "Mai"
+    ],
+    [
+     "juin (m.)",
+     "Juni"
+    ],
+    [
+     "juillet (m.)",
+     "Juli"
+    ],
+    [
+     "août (m.)",
+     "August"
+    ],
+    [
+     "septembre (m.)",
+     "September"
+    ],
+    [
+     "octobre (m.)",
+     "Oktober"
+    ],
+    [
+     "novembre (m.)",
+     "November"
+    ],
+    [
+     "quand",
+     "wann"
+    ],
+    [
+     "le premier",
+     "der erste"
+    ],
+    [
+     "l’âge )m.)",
+     "das Alter"
+    ],
+    [
+     "Tu as quel âge?",
+     "Wie alt bist du?"
+    ],
+    [
+     "il s’appelle",
+     "er heißt"
+    ],
+    [
+     "la Pentecôte",
+     "Pfingsten"
+    ],
+    [
+     "Noël (m.)",
+     "Weihnachten"
+    ],
+    [
+     "le nouvel an",
+     "Neujahr"
+    ],
+    [
+     "le baptême",
+     "die Taufe"
+    ],
+    [
+     "le 14 Juillet",
+     "der 14. Juli französischer Nationalfeiertag"
+    ],
+    [
+     "Pâques",
+     "Ostern"
+    ],
+    [
+     "le mariage",
+     "die Hochzeit"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Unité 4",
+   "words": [
+    [
+     "un collège",
+     "ein Collège"
+    ],
+    [
+     "une cour",
+     "ein (Schul-)Hof"
+    ],
+    [
+     "un élève/une élève",
+     "ein Schüler/eine Schülerin"
+    ],
+    [
+     "un cours",
+     "eine Unterrichtsstunde"
+    ],
+    [
+     "l’allemand )m.)",
+     "Deutsch"
+    ],
+    [
+     "un retard",
+     "eine Verspätung"
+    ],
+    [
+     "être en retard",
+     "zu spät kommen"
+    ],
+    [
+     "une cantine",
+     "eine Kantine, eine Mensa"
+    ],
+    [
+     "une infirmerie",
+     "eine Krankenstation"
+    ],
+    [
+     "Aïe!",
+     "Aua!"
+    ],
+    [
+     "un pied",
+     "ein Fuß"
+    ],
+    [
+     "jouer",
+     "spielen"
+    ],
+    [
+     "Balzac, Honoré de",
+     "französischer Schriftsteller, 1799- 1850"
+    ],
+    [
+     "une journée",
+     "ein Tag"
+    ],
+    [
+     "une heure",
+     "eine Stunde"
+    ],
+    [
+     "sept heures",
+     "sieben Uhr"
+    ],
+    [
+     "sept heures et demie",
+     "halb acht"
+    ],
+    [
+     "sept heures moins le quart",
+     "Viertel vor sieben Uhr"
+    ],
+    [
+     "sept heures et quart",
+     "Viertel nach sieben"
+    ],
+    [
+     "un lit",
+     "ein Bett"
+    ],
+    [
+     "demi/demie",
+     "halb"
+    ],
+    [
+     "les toilettes ( f.pl.)",
+     "die Toilette"
+    ],
+    [
+     "un quart",
+     "ein Viertel"
+    ],
+    [
+     "huit heures et quart",
+     "Viertel nach acht"
+    ],
+    [
+     "midi",
+     "zwölf Uhr (mittags)"
+    ],
+    [
+     "après",
+     "nach, danach"
+    ],
+    [
+     "rentrer",
+     "zurückkommen, nach Hause gehen"
+    ],
+    [
+     "à la maison",
+     "zu Hause, nach Hause"
+    ],
+    [
+     "six heures moins le quart",
+     "Viertel vor sechs"
+    ],
+    [
+     "chez qn",
+     "bei jemandem"
+    ],
+    [
+     "la télévision",
+     "das Fernsehen"
+    ],
+    [
+     "commencer",
+     "anfangen, beginnen"
+    ],
+    [
+     "Quelle heure est-il?",
+     "Wie viel Uhr ist es?, Wie spät ist es?"
+    ],
+    [
+     "à quelle heure?",
+     "um wie viel Uhr?"
+    ],
+    [
+     "de … à",
+     "von … bis"
+    ],
+    [
+     "une clé",
+     "ein Schlüssel"
+    ],
+    [
+     "une clé USB",
+     "ein USB-Stick"
+    ],
+    [
+     "lundi (m.)",
+     "Montag, am Montag"
+    ],
+    [
+     "aller",
+     "gehen, fahren"
+    ],
+    [
+     "ne … pas",
+     "nicht"
+    ],
+    [
+     "la 6eA",
+     "die Klasse 6A"
+    ],
+    [
+     "une minute",
+     "eine Minute"
+    ],
+    [
+     "une classe",
+     "eine Klasse"
+    ],
+    [
+     "sous",
+     "unter"
+    ],
+    [
+     "une salle de cours",
+     "ein Klassenraum"
+    ],
+    [
+     "Excusez-moi.",
+     "Entschuldigen Sie./Entschuldigung!, Entschuldigung!"
+    ],
+    [
+     "Excuse-moi.",
+     "Entschuldige bitte"
+    ],
+    [
+     "une place",
+     "ein Platz"
+    ],
+    [
+     "la récréation",
+     "die Pause"
+    ],
+    [
+     "retrouver qn/qc",
+     "jemanden treffen, etwas wiederfinden"
+    ],
+    [
+     "en 6eB",
+     "in der 6B"
+    ],
+    [
+     "raconter qc",
+     "etwas erzählen"
+    ],
+    [
+     "Il/Elle est à qui?",
+     "Wem gehört er/sie/es?"
+    ],
+    [
+     "Je ne sais pas.",
+     "Ich weiß nicht"
+    ],
+    [
+     "Ce ne sont pas mes affaires.",
+     "Das sind nicht meine Sachen"
+    ],
+    [
+     "discuter (de qc)",
+     "(über etwas) diskutieren, sich (über etwas) unterhalten"
+    ],
+    [
+     "un professeur/une professeure",
+     "ein Lehrer/eine Lehrerin"
+    ],
+    [
+     "le temps",
+     "die Zeit, das Wetter"
+    ],
+    [
+     "l’emploi )m.) du temps",
+     "der Stundenplan"
+    ],
+    [
+     "mardi (m.)",
+     "Dienstag, am Dienstag"
+    ],
+    [
+     "mercredi (m.)",
+     "Mittwoch, am Mittwoch"
+    ],
+    [
+     "jeudi (m.)",
+     "Donnerstag, am Donnerstag"
+    ],
+    [
+     "vendredi (m.)",
+     "Freitag, am Freitag"
+    ],
+    [
+     "samedi (m.)",
+     "Samstag, am Samstag"
+    ],
+    [
+     "dimanche (m.)",
+     "Sonntag, am Sonntag"
+    ],
+    [
+     "un mot",
+     "ein Wort"
+    ],
+    [
+     "un gymnase",
+     "eine Turnhalle"
+    ],
+    [
+     "un rêve",
+     "ein Traum"
+    ],
+    [
+     "cool (fam.)",
+     "cool"
+    ],
+    [
+     "cliquer",
+     "klicken"
+    ],
+    [
+     "notre/nos",
+     "unser/unsere"
+    ],
+    [
+     "votre/vos",
+     "euer/eure, Ihr/Ihre"
+    ],
+    [
+     "leur/leurs",
+     "ihr/ihre"
+    ],
+    [
+     "une interrogation",
+     "eine Klassenarbeit"
+    ],
+    [
+     "quelque chose",
+     "etwas"
+    ],
+    [
+     "un sac",
+     "eine Tasche"
+    ],
+    [
+     "faire qc",
+     "etwas tun /machen"
+    ],
+    [
+     "une copie",
+     "eine Kopie"
+    ],
+    [
+     "un exercice",
+     "eine Übung"
+    ],
+    [
+     "si",
+     "doch"
+    ],
+    [
+     "comme ça",
+     "so, auf diese Weise"
+    ],
+    [
+     "comme",
+     "wie, als"
+    ],
+    [
+     "les devoirs (m. pl.)",
+     "die (Haus)Aufgaben"
+    ],
+    [
+     "avoir raison",
+     "Recht haben"
+    ],
+    [
+     "une partie",
+     "ein Teil"
+    ],
+    [
+     "la fin",
+     "das Ende/der Schluss"
+    ],
+    [
+     "un titre",
+     "Titel"
+    ],
+    [
+     "derrière",
+     "hinter"
+    ],
+    [
+     "l’E.P.S. )Education physique et sportive) (f.)",
+     "Sport als Schulfach"
+    ],
+    [
+     "les arts plastiques (m.)",
+     "Kunst als Schulfach"
+    ],
+    [
+     "les S.V.T. (Sciences de la vie et de la terre) (f.)",
+     "Biologie (als Schulfach)"
+    ],
+    [
+     "la technologie",
+     "Technik"
+    ],
+    [
+     "l’anglais )m.)",
+     "Englisch"
+    ],
+    [
+     "les mathématiques (f.)",
+     "Mathematik"
+    ],
+    [
+     "l’histoire-géo )f.)",
+     "Geschichte und Erdkunde als Schulfach"
+    ],
+    [
+     "l’éducation musicale )f.)",
+     "Musik als Schulfach"
+    ],
+    [
+     "le français",
+     "Französisch"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Unité 5",
+   "words": [
+    [
+     "un quartier",
+     "ein Stadtviertel"
+    ],
+    [
+     "Batignolles",
+     "Name eines Viertels in Paris"
+    ],
+    [
+     "le, la dix-septième",
+     "der, die, das siebzehnte"
+    ],
+    [
+     "un arrondissement",
+     "ein Arrondissement ein Verwaltungsbezirk"
+    ],
+    [
+     "une photo",
+     "ein Foto"
+    ],
+    [
+     "une avenue",
+     "eine Straße"
+    ],
+    [
+     "Interclub 17",
+     "Interclub 17 Name eines Jugendzentrums"
+    ],
+    [
+     "une activité",
+     "eine Freizeitbeschäftigung"
+    ],
+    [
+     "tout le monde",
+     "alle, jeder"
+    ],
+    [
+     "un stand",
+     "ein Stand, eine Bude"
+    ],
+    [
+     "une crêpe",
+     "eine Crêpe"
+    ],
+    [
+     "un taxi",
+     "ein Taxi"
+    ],
+    [
+     "passer",
+     "etwas verbringen"
+    ],
+    [
+     "la nuit",
+     "die Nacht"
+    ],
+    [
+     "une entrée",
+     "ein Eingang"
+    ],
+    [
+     "le soir",
+     "der Abend"
+    ],
+    [
+     "ce soir",
+     "heute Abend"
+    ],
+    [
+     "un jour",
+     "ein Tag"
+    ],
+    [
+     "ma puce (fam.)",
+     "meine Kleine wörtl.: mein Floh"
+    ],
+    [
+     "A plus, ma puce!",
+     "Bis später, mein Kleines"
+    ],
+    [
+     "une voiture",
+     "ein Auto"
+    ],
+    [
+     "en voiture",
+     "mit dem Auto"
+    ],
+    [
+     "loin",
+     "weit (Adv.)"
+    ],
+    [
+     "à pied",
+     "zu Fuß"
+    ],
+    [
+     "aller faire qc",
+     "etwas tun werden"
+    ],
+    [
+     "un appartement",
+     "eine Wohnung"
+    ],
+    [
+     "une pièce",
+     "ein Zimmer"
+    ],
+    [
+     "une salle de bains",
+     "ein Bad, ein Badezimmer"
+    ],
+    [
+     "un salon",
+     "ein Wohnzimmer"
+    ],
+    [
+     "une chambre d’enfant",
+     "ein Kinderzimmer"
+    ],
+    [
+     "une salle à manger",
+     "ein Esszimmer"
+    ],
+    [
+     "les W.-C.",
+     "die Toilette"
+    ],
+    [
+     "un couloir",
+     "ein Gang, ein Flur"
+    ],
+    [
+     "une table",
+     "ein Tisch"
+    ],
+    [
+     "à table",
+     "bei Tisch"
+    ],
+    [
+     "un repas",
+     "ein Essen, eine Mahlzeit"
+    ],
+    [
+     "minuit (m.)",
+     "Mitternacht/12 Uhr nachts"
+    ],
+    [
+     "le matin",
+     "der Morgen"
+    ],
+    [
+     "un tour",
+     "eine Tour, ein Rundgang"
+    ],
+    [
+     "le samedi",
+     "samstags"
+    ],
+    [
+     "l’après-midi )m.) )f.)",
+     "der Nachmittag, nachmittags"
+    ],
+    [
+     "faire du judo",
+     "Judo machen, betreiben"
+    ],
+    [
+     "je voudrais …",
+     "ich möchte gerne …"
+    ],
+    [
+     "le bruit",
+     "das Geräusch, der Lärm"
+    ],
+    [
+     "tard",
+     "spät"
+    ],
+    [
+     "une cuisine",
+     "eine Küche"
+    ],
+    [
+     "quitter qc",
+     "etwas verlassen"
+    ],
+    [
+     "des spaghettis(m. pl.)",
+     "Spaghetti"
+    ],
+    [
+     "déjà",
+     "schon"
+    ],
+    [
+     "le volley(ball)",
+     "Volleyball"
+    ],
+    [
+     "le hand-ball",
+     "Handball"
+    ],
+    [
+     "l’équitationf.",
+     "das Reiten"
+    ],
+    [
+     "le cyclisme",
+     "Radfahren"
+    ],
+    [
+     "le ski",
+     "Ski fahren"
+    ],
+    [
+     "la natation",
+     "das Schwimmen"
+    ],
+    [
+     "la danse",
+     "der Tanz, das Tanzen"
+    ],
+    [
+     "le théâtre",
+     "das Theater"
+    ],
+    [
+     "une guitare",
+     "eine Gitarre"
+    ],
+    [
+     "le tennis",
+     "Tennis"
+    ],
+    [
+     "à droite",
+     "(nach) rechts"
+    ],
+    [
+     "à gauche",
+     "(nach) links"
+    ],
+    [
+     "tout droit",
+     "geradeaus"
+    ],
+    [
+     "traverser qc",
+     "etwas überqueren"
+    ],
+    [
+     "un carrefour",
+     "eine Kreuzung"
+    ],
+    [
+     "tourner",
+     "drehen, abbiegen"
+    ],
+    [
+     "pour faire qc",
+     "um etwas zu tun"
+    ],
+    [
+     "beaucoup",
+     "viel"
+    ],
+    [
+     "Merci beaucoup!",
+     "Vielen Dank!"
+    ],
+    [
+     "la poste",
+     "die Post"
+    ],
+    [
+     "une piscine",
+     "ein Schwimmbad"
+    ],
+    [
+     "Vous pouvez répéter, s’il vous plaît?",
+     "Können Sie bitte wiederholen?"
+    ],
+    [
+     "un champion/une championne",
+     "ein Champion, ein Meister/eine Meisterin"
+    ],
+    [
+     "un numéro",
+     "eine Nummer"
+    ],
+    [
+     "un combat",
+     "ein Kampf"
+    ],
+    [
+     "vraiment",
+     "wirklich"
+    ],
+    [
+     "même",
+     "sogar"
+    ],
+    [
+     "une interview",
+     "ein Interview"
+    ],
+    [
+     "est-ce que",
+     "Frageformel"
+    ],
+    [
+     "gagner qc",
+     "etwas gewinnen"
+    ],
+    [
+     "poser qc",
+     "etwas setzen/stellen/legen"
+    ],
+    [
+     "une question",
+     "eine Frage"
+    ],
+    [
+     "Comment est-ce que ...?",
+     "Wie ... ?"
+    ],
+    [
+     "tomber",
+     "fallen"
+    ],
+    [
+     "faire mal",
+     "weh tun"
+    ],
+    [
+     "pourquoi?",
+     "warum?"
+    ],
+    [
+     "parce que",
+     "weil"
+    ],
+    [
+     "trop",
+     "zu viel, zu sehr"
+    ],
+    [
+     "nul",
+     "blöd"
+    ],
+    [
+     "C’est trop nul! )fam.)",
+     "Das ist zu blöd! ugs"
+    ],
+    [
+     "avoir mal",
+     "Schmerzen haben"
+    ],
+    [
+     "la planche à voile",
+     "das Windsurfen"
+    ],
+    [
+     "le ski nautique",
+     "das Wasserskifahren"
+    ],
+    [
+     "une maison des jeunes",
+     "ein Jugendzentrum"
+    ],
+    [
+     "un terrain de foot",
+     "ein Fußballplatz"
+    ],
+    [
+     "un club de foot",
+     "ein Fußballverein"
+    ],
+    [
+     "un club sportif",
+     "ein Sportverein"
+    ],
+    [
+     "une école de musique",
+     "eine Musikschule"
+    ],
+    [
+     "un glacier",
+     "ein Eisverkäufer, eine Eisdiele"
+    ],
+    [
+     "un coiffeur/une coiffeuse",
+     "ein Frisör, eine Frisörin"
+    ],
+    [
+     "une papeterie",
+     "ein Schreibwarengeschäft"
+    ],
+    [
+     "un supermarché",
+     "ein Supermarkt"
+    ],
+    [
+     "un grand magasin",
+     "ein Kaufhaus"
+    ],
+    [
+     "un kiosque",
+     "ein Kiosk"
+    ],
+    [
+     "une bibliothèque",
+     "eine Bücherei"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Unité 6",
+   "words": [
+    [
+     "une fête",
+     "ein Fest, eine Party"
+    ],
+    [
+     "une fête nationale",
+     "ein Nationalfeiertag"
+    ],
+    [
+     "les gens(m. pl.)",
+     "die Leute"
+    ],
+    [
+     "un bal",
+     "ein Ball, ein Fest"
+    ],
+    [
+     "grand/grande",
+     "groß"
+    ],
+    [
+     "un feu/des feux",
+     "ein Feuer/Feuer"
+    ],
+    [
+     "un feu d’artifice",
+     "ein Feuerwerk"
+    ],
+    [
+     "une tour",
+     "ein Turm"
+    ],
+    [
+     "la tour Eiffel",
+     "der Eiffelturm"
+    ],
+    [
+     "danser",
+     "tanzen"
+    ],
+    [
+     "le TGV",
+     "der TGV"
+    ],
+    [
+     "une personne",
+     "eine Person"
+    ],
+    [
+     "l’arrivée )f.)",
+     "die Ankunft"
+    ],
+    [
+     "un problème",
+     "ein Problem"
+    ],
+    [
+     "téléphoner à qn",
+     "mit jemandem telefonieren, jemanden anrufen"
+    ],
+    [
+     "rester",
+     "bleiben"
+    ],
+    [
+     "hier",
+     "gestern"
+    ],
+    [
+     "les vacances (f. pl.)",
+     "der Urlaub, die Ferien"
+    ],
+    [
+     "dernier/dernière",
+     "letzter/letzte/letztes"
+    ],
+    [
+     "triste/triste",
+     "traurig"
+    ],
+    [
+     "intéressant/intéressante",
+     "interessant"
+    ],
+    [
+     "très",
+     "sehr"
+    ],
+    [
+     "bon/bonne",
+     "gut"
+    ],
+    [
+     "peut-être",
+     "vielleicht"
+    ],
+    [
+     "une gare",
+     "ein Bahnhof"
+    ],
+    [
+     "Lyon",
+     "Lyon Stadt im Osten Frankreichs"
+    ],
+    [
+     "un chanteur/une chanteuse",
+     "ein Sänger/eine Sängerin"
+    ],
+    [
+     "oublier qc",
+     "etwas vergessen"
+    ],
+    [
+     "petit/petite",
+     "klein"
+    ],
+    [
+     "enfin",
+     "endlich, schließlich"
+    ],
+    [
+     "un chapeau",
+     "ein Hut"
+    ],
+    [
+     "joli/jolie",
+     "hübsch"
+    ],
+    [
+     "une robe",
+     "ein Kleid"
+    ],
+    [
+     "long/longue",
+     "lang"
+    ],
+    [
+     "un pantalon",
+     "eine Hose"
+    ],
+    [
+     "vert/verte",
+     "grün"
+    ],
+    [
+     "content/contente",
+     "zufrieden, froh"
+    ],
+    [
+     "avant",
+     "vor"
+    ],
+    [
+     "mettre qc",
+     "etwas stellen/legen/setzen, etwas anziehen"
+    ],
+    [
+     "la Place de la Bastille",
+     "der Platz der Bastille"
+    ],
+    [
+     "mauvais/mauvaise",
+     "schlecht"
+    ],
+    [
+     "donner qc à qn",
+     "jemandem etwas geben"
+    ],
+    [
+     "une casquette",
+     "eine Kappe, eine Schirmmütze"
+    ],
+    [
+     "la poche",
+     "die Tasche, die Hosentasche"
+    ],
+    [
+     "demander (qc) à qn",
+     "jemanden (nach etwas) fragen, jemanden (um etwas) bitten"
+    ],
+    [
+     "entre",
+     "zwischen"
+    ],
+    [
+     "montrer qc à qn",
+     "jemandem etwas zeigen"
+    ],
+    [
+     "parler à qn",
+     "mit jemandem sprechen"
+    ],
+    [
+     "autre/autre",
+     "anderer/andere/anderes"
+    ],
+    [
+     "rencontrer qn",
+     "jemanden treffen, jemandem begegnen"
+    ],
+    [
+     "aider qn",
+     "jemandem helfen"
+    ],
+    [
+     "un courriel",
+     "eine E-Mail"
+    ],
+    [
+     "une couleur",
+     "eine Farbe"
+    ],
+    [
+     "bleu/bleue",
+     "blau"
+    ],
+    [
+     "blanc/blanche",
+     "weiß"
+    ],
+    [
+     "rouge/rouge",
+     "rot"
+    ],
+    [
+     "jaune/jaune",
+     "gelb"
+    ],
+    [
+     "surtout",
+     "vor allem"
+    ],
+    [
+     "un vêtement",
+     "ein Kleidungsstück"
+    ],
+    [
+     "noir/noire",
+     "schwarz"
+    ],
+    [
+     "gris/grise",
+     "grau"
+    ],
+    [
+     "un jean",
+     "eine Jeans"
+    ],
+    [
+     "une basket",
+     "ein Turnschuh"
+    ],
+    [
+     "une jupe",
+     "ein Rock"
+    ],
+    [
+     "un anorak",
+     "ein Anorak"
+    ],
+    [
+     "une chemise",
+     "ein Hemd"
+    ],
+    [
+     "une veste",
+     "eine Jacke"
+    ],
+    [
+     "une chaussure",
+     "ein Schuh"
+    ],
+    [
+     "un pull",
+     "ein Pulli"
+    ],
+    [
+     "les fringues f. (fam.)",
+     "die Klamotten"
+    ],
+    [
+     "un short",
+     "Shorts"
+    ],
+    [
+     "un sweat",
+     "ein Sweatshirt"
+    ],
+    [
+     "un blouson",
+     "ein Blouson, eine Jacke"
+    ],
+    [
+     "un poème",
+     "ein Gedicht"
+    ],
+    [
+     "un sketch",
+     "ein Sketch"
+    ],
+    [
+     "un sandwich",
+     "ein Sandwich"
+    ],
+    [
+     "une boisson",
+     "ein Getränk"
+    ],
+    [
+     "une tarte flambée",
+     "ein Flammkuchen"
+    ],
+    [
+     "une pizza",
+     "eine Pizza"
+    ],
+    [
+     "des chips (f.)",
+     "Chips"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Unité 7",
+   "words": [
+    [
+     "une semaine",
+     "eine Woche"
+    ],
+    [
+     "un reportage",
+     "eine Reportage"
+    ],
+    [
+     "une ville",
+     "eine Stadt"
+    ],
+    [
+     "un assistant/une assistante",
+     "ein Assistent/eine Assistentin"
+    ],
+    [
+     "un endroit",
+     "ein Ort"
+    ],
+    [
+     "un touriste/une touriste",
+     "ein Tourist/eine Touristin"
+    ],
+    [
+     "le Louvre",
+     "der Louvre"
+    ],
+    [
+     "un musée",
+     "ein Museum"
+    ],
+    [
+     "une cathédrale",
+     "eine Kathedrale"
+    ],
+    [
+     "Notre-Dame",
+     "Notre-Dame Kathedrale im Zentrum von Paris"
+    ],
+    [
+     "la Défense",
+     "Stadtteil von Paris"
+    ],
+    [
+     "moderne",
+     "modern"
+    ],
+    [
+     "l’Arc de triomphe )m.)",
+     "der Arc de triomphe Triumpfbogen"
+    ],
+    [
+     "visiter qc",
+     "etwas besichtigen"
+    ],
+    [
+     "beau",
+     "schön"
+    ],
+    [
+     "Il fait beau.",
+     "Es ist schönes Wetter"
+    ],
+    [
+     "faire de l’escalade",
+     "klettern"
+    ],
+    [
+     "chaud/chaude",
+     "warm, heiß"
+    ],
+    [
+     "Il fait chaud.",
+     "Es ist warm/heiß"
+    ],
+    [
+     "la vue",
+     "die Aussicht"
+    ],
+    [
+     "une boutique",
+     "eine Boutique, ein Ladengeschäft"
+    ],
+    [
+     "un souvenir",
+     "eine Erinnerung, ein Andenken"
+    ],
+    [
+     "un bureau",
+     "ein Büro, ein Schreibtisch, hier: ein Arbeitszimmer"
+    ],
+    [
+     "Eiffel, Gustave",
+     "französischer Ingenieur, 1832- 1923"
+    ],
+    [
+     "écrire qc à qn",
+     "jemandem etwas schreiben"
+    ],
+    [
+     "une carte",
+     "eine Karte"
+    ],
+    [
+     "une carte postale",
+     "eine Postkarte, eine Ansichtskarte"
+    ],
+    [
+     "le vent",
+     "der Wind"
+    ],
+    [
+     "Il y a du vent.",
+     "Es ist windig"
+    ],
+    [
+     "beaucoup de",
+     "viel(e)"
+    ],
+    [
+     "Quel temps fait-il?",
+     "Wie ist das Wetter?"
+    ],
+    [
+     "froid/froide",
+     "kalt"
+    ],
+    [
+     "neiger",
+     "schneien"
+    ],
+    [
+     "Il fait mauvais.",
+     "Es ist schlechtes Wetter"
+    ],
+    [
+     "pleuvoir",
+     "regnen"
+    ],
+    [
+     "Il pleut.",
+     "Es regnet"
+    ],
+    [
+     "Il fait froid.",
+     "Es ist kalt"
+    ],
+    [
+     "lire qc/qc à qn",
+     "etwas lesen, jemandem etwas vorlesen"
+    ],
+    [
+     "Cher …/Chère …",
+     "Lieber …/Liebe … )Anrede)"
+    ],
+    [
+     "papi/papy (fam.)",
+     "Opi"
+    ],
+    [
+     "mamie ugs.",
+     "Omi"
+    ],
+    [
+     "génial/géniale",
+     "super, genial"
+    ],
+    [
+     "la Joconde",
+     "Mona Lisa Gemälde von Leonardo da Vinci"
+    ],
+    [
+     "Coucou!",
+     "Hallo!"
+    ],
+    [
+     "Comment allez-vous?",
+     "Wie geht es euch/Ihnen?"
+    ],
+    [
+     "un million",
+     "eine Million"
+    ],
+    [
+     "un kilomètre",
+     "ein Kilometer"
+    ],
+    [
+     "tôt (adv.)",
+     "früh (Adv.)"
+    ],
+    [
+     "un bus",
+     "ein Bus"
+    ],
+    [
+     "une station",
+     "eine Station, eine Haltestelle"
+    ],
+    [
+     "le métro",
+     "die Metro, die U-Bahn"
+    ],
+    [
+     "fatigué/fatiguée",
+     "müde"
+    ],
+    [
+     "par jour",
+     "pro Tag, täglich"
+    ],
+    [
+     "un moyen de transport",
+     "ein Verkehrsmittel"
+    ],
+    [
+     "un peu",
+     "ein wenig"
+    ],
+    [
+     "la gare de l’Est",
+     "der Gare de l’Est )der Ostbahnhof)"
+    ],
+    [
+     "un ticket",
+     "ein Fahrschein, eine Fahrkarte"
+    ],
+    [
+     "écologique/écologique",
+     "ökologisch, umweltfreundlich"
+    ],
+    [
+     "en train",
+     "mit dem Zug"
+    ],
+    [
+     "un avion",
+     "ein Flugzeug"
+    ]
+   ]
+  }
+ ]
+}
