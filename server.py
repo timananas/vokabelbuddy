@@ -119,7 +119,8 @@ def auth_load():
         AUTH_MEM['trust_users'] = {str(k): str(v) for k, v in (d.get('trust_users') or {}).items()
                                    if str(k) in AUTH_MEM['trusted']}
         AUTH_MEM['user_series'] = {str(k): str(v) for k, v in (d.get('user_series') or {}).items()}
-        AUTH_MEM['kid_series'] = {str(k): str(v) for k, v in (d.get('kid_series') or {}).items()}
+        AUTH_MEM['kid_series'] = {str(k): (','.join(str(x) for x in v) if isinstance(v, list) else str(v))
+                                for k, v in (d.get('kid_series') or {}).items()}
         now = time.time()
         AUTH_MEM['sessions'] = {str(k): v for k, v in (d.get('sessions') or {}).items()
                                 if isinstance(v, dict) and v.get('exp', 0) > now}
@@ -1207,10 +1208,13 @@ class Handler(_AuthGateMixin, BaseHTTPRequestHandler):
                 user_map = AUTH_MEM.get('user_series', {})
                 kid_choice = kid_map.get(target_kid) if target_kid else ''
                 fallback_user = user_map.get(me['id'], '') if me else ''
-                chosen = kid_choice or fallback_user or 'access'
-                if chosen not in ('access', 'greenline', 'headlight', 'decouvertes'):
-                    chosen = 'access'
-                books = [b for b in BOOKS if b.get('series', 'access') == chosen]
+                chosen_raw = str(kid_choice or fallback_user or 'access')
+                allowed = [s.strip() for s in chosen_raw.replace(';', ',').split(',') if s.strip()]
+                allowed = [s for s in allowed if s in ('access', 'greenline', 'headlight', 'decouvertes')]
+                if not allowed:
+                    allowed = ['access']
+                chosen = allowed[0]
+                books = [b for b in BOOKS if b.get('series', 'access') in allowed]
                 self._json({'version': VERSION,
                             'books': books,
                             'kids': KIDS + extra_kids,
@@ -1709,9 +1713,21 @@ class Handler(_AuthGateMixin, BaseHTTPRequestHandler):
                     self._json({'error': 'Nur Eltern dürfen umstellen'}, 403)
                     return
                 # Kid-spezifische Reihen-Wahl (pro Kind) — persistiert in auth.json:
-                AUTH_MEM.setdefault('kid_series', {})[kid] = want
+                mode = _norm(body.get('mode') or 'set')
+                cur = str(AUTH_MEM.setdefault('kid_series', {}).get(kid, '') or '')
+                cur_list = [s.strip() for s in cur.replace(';', ',').split(',') if s.strip()]
+                if mode == 'add':
+                    if want not in cur_list:
+                        cur_list.append(want)
+                elif mode == 'remove':
+                    cur_list = [s for s in cur_list if s != want]
+                    if not cur_list:
+                        cur_list = ['access']
+                else:
+                    cur_list = [want]
+                AUTH_MEM['kid_series'][kid] = ','.join(cur_list)
                 auth_save()
-                self._json({'ok': True, 'kid': kid, 'series': want})
+                self._json({'ok': True, 'kid': kid, 'series': want, 'mode': mode})
                 return
             if r == '/api/series':
                 me = self._session_user()
