@@ -509,6 +509,18 @@ window.fetch = function(...args){
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Sprache je Buch (FR = Découvertes-Reihe) für die Hinweis-Texte:
 const VB_L=()=>(/^(decouvertes|fr)/.test(book||'')?'Französisch':'Englisch');
+const VB_S=()=>(/^(decouvertes|fr)/.test(book||'')?'FR':'EN');
+function vbLangUI(){
+  try{
+    const S=VB_S();
+    const l=document.querySelector('#dirSeg [data-dv="en2de"]');
+    const rr=document.querySelector('#dirSeg [data-dv="de2en"]');
+    if(l) l.textContent=S+' → DE';
+    if(rr) rr.textContent='DE → '+S;
+    const h=document.querySelector('#viewHome h2');
+    if(h) h.textContent=(S==='FR'?'Französischbuch':'Englischbuch');
+  }catch(e){ console.warn('vbLangUI', e); }
+}
 let META=null, book='', kid='';  // Kontext kommt in init() aus dem Per-User-Speicher (_ctxGet)
 let ME=null; // {user, role, kid} vom Server (Auth) — Kids-Pflichtkontext
 // ---- PER-USER-KONTEXT (Leichen-Schutz): kid/book hängen an DEM ANGEMELDETEN USER —
@@ -1142,7 +1154,8 @@ async function loadChapters(){
       else{ sel.add(c.num); el.classList.add('on'); }
       const ok2=chapters.filter(x=>sel.has(x.num)).some(x=>x.count>0);
       $('startBtn').disabled=!ok2;
-      fillRangeSelects().then(()=>{ fillRangeUI(); applyRange(); });
+      fillRangeSelects().then(()=>{ vbLangUI();
+    fillRangeUI(); applyRange(); });
     };
     host.appendChild(el);
   }
